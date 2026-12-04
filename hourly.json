@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04T20:51:41.028453+00:00",
+  "updated_at": "2026-12-04T21:45:09.056149+00:00",
   "sources": [
     {
       "id": "bashorg_rf",
@@ -52,5 +52,90 @@
       "platform": "telegram"
     }
   ],
-  "quotes": []
+  "quotes": [
+    {
+      "id": "vk_smeh_u_rechki_160121",
+      "source_id": "vk_smeh_u_rechki",
+      "type": "mixed",
+      "content": "#Смехуречки #Приколы #Смех #Юмор #Ржака",
+      "rating": 2,
+      "original_url": "https://vk.com/wall-146746714_160121",
+      "images": [
+        "https://sun9-37.vkuserphoto.ru/s/v1/ig2/493aES68K4tlVK2wh3Kkw56Dx7jUD5ItBpNSOC6wvmwuMCxPFvthoNPCeFrFy30iOQGQKmKrMcNnRJmXiSZVF5bb.jpg?quality=96&as=32x39,48x59,72x88,108x133,160x197,240x295,360x442,480x590,540x664,640x786,720x885,1080x1327,1106x1359&from=bu&cs=1106x0"
+      ],
+      "added_at": "2026-12-04T21:45:09.056149+00:00"
+    },
+    {
+      "id": "vk_prikol_sms_smex_394388",
+      "source_id": "vk_prikol_sms_smex",
+      "type": "image",
+      "content": "",
+      "rating": 6,
+      "original_url": "https://vk.com/wall-83492255_394388",
+      "images": [
+        "https://sun9-71.vkuserphoto.ru/s/v1/ig2/LivO5JEn80hN3YSwrnaItqGAiIe67jOTEP_vtoxhqSeJJVdjJPS7WebYm0cYKekrzagbD80eKRC0DxYAQ1VDca9cZwPrqQ.jpg?quality=96&as=32x24,48x36,72x54,108x81,160x120,240x180,360x270,480x360,540x405,640x480,700x525&from=bu&cs=700x0"
+      ],
+      "added_at": "2026-12-04T21:45:09.056149+00:00"
+    },
+    {
+      "id": "vk_ygapchik_559745",
+      "source_id": "vk_ygapchik",
+      "type": "image",
+      "content": "",
+      "rating": 0,
+      "original_url": "https://vk.com/wall-59595086_559745",
+      "images": [
+        "https://sun9-56.vkuserphoto.ru/s/v1/ig2/3nt-7KM5a1Yi8emhzReKc7rTq6dCgTlX4ELYhvB1jqs_fvVjhoTGBLhZn_wGMjZ9jTZRjPZVHE6QhR3DbKQKtjJN.jpg?quality=95&crop=0,38,808,1212&as=32x48,48x72,72x108,108x162,160x240,240x360,360x540,480x720,540x810,640x960,720x1080,808x1212&from=bu&cs=808x0"
+      ],
+      "added_at": "2026-12-04T21:45:09.056149+00:00"
+    },
+    {
+      "id": "vk_prikol_sms_smex_394588",
+      "source_id": "vk_prikol_sms_smex",
+      "type": "image",
+      "content": "",
+      "rating": 0,
+      "original_url": "https://vk.com/wall-83492255_394588",
+      "images": [
+        "https://sun9-63.vkuserphoto.ru/s/v1/ig2/V3e4_j8QPL6WvvFzyQuOBx_ArWPqhwb_yng6PS8Z-DsJuGighwBWmV7Xeax5fzOa6GLPlzcW1ND0wpTamp3ZXUB3.jpg?quality=96&as=32x27,48x40,72x60,108x91,160x134,240x201,360x302,480x402,540x453,640x537,720x604,1080x905,1280x1073,1440x1207,1999x1676&from=bu&cs=1999x0"
+      ],
+      "added_at": "2026-12-04T21:45:09.056149+00:00"
+    },
+    {
+      "id": "vk_smeh_u_rechki_160156",
+      "source_id": "vk_smeh_u_rechki",
+      "type": "mixed",
+      "content": "#Смехуречки #Приколы #Смех #Юмор #Ржака",
+      "rating": 0,
+      "original_url": "https://vk.com/wall-146746714_160156",
+      "images": [
+        "https://sun9-63.vkuserphoto.ru/s/v1/ig2/0BQk9TlQDjXgB0l9YXL1Z03QxSuuaNoD_cVSuCHR9RLe0qZR4iv5ZTZSu6wBUxlO-3JoUVbw30WLdGnpouLEf2eACgdgUQ.jpg?quality=96&as=32x27,48x40,72x61,108x91,160x135,240x202,360x303,480x404,540x454,624x525&from=bu&cs=624x0"
+      ],
+      "added_at": "2026-12-04T21:45:09.056149+00:00"
+    },
+    {
+      "id": "tg_ithumor_16208",
+      "source_id": "tg_ithumor",
+      "content": "",
+      "rating": 11502,
+      "images": [
+        "https://quotes-api.rustasmand.workers.dev/images/tg_ithumor_16208.jpg"
+      ],
+      "original_url": "https://t.me/ithumor/16208",
+      "added_at": "2026-12-04T21:45:09.056149+00:00",
+      "type": "image"
+    },
+    {
+      "id": "vk_ostroumor_875004",
+      "source_id": "vk_ostroumor",
+      "type": "image",
+      "content": "",
+      "rating": 437,
+      "original_url": "https://vk.com/wall-93463988_875004",
+      "images": [
+        "https://sun9-39.vkuserphoto.ru/s/v1/ig2/cHdVO4HMd3PfZjQ2fOWyoumXuANZulkLJaG75uEQHfTc70bRlrcxrBpwlHcwYG7zEgGBR1MMOyWXB1nX1BvmSy65fM1TVA.jpg?quality=96&as=32x32,48x48,72x72,108x108,160x160,240x240,360x360,480x480,540x540,640x640,720x720,765x765&from=bu&cs=765x0"
+      ],
+      "added_at": "2026-12-04T21:45:09.056149+00:00"
+    }
+  ]
 }
