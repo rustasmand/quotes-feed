@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05T21:40:01.552930+00:00",
+  "updated_at": "2026-12-05T22:39:28.310406+00:00",
   "sources": [
     {
       "id": "bashorg_rf",
@@ -54,40 +54,52 @@
   ],
   "quotes": [
     {
-      "id": "vk_ygapchik_560215",
+      "id": "vk_prikol_sms_smex_394588",
+      "source_id": "vk_prikol_sms_smex",
+      "type": "image",
+      "content": "",
+      "rating": 1,
+      "original_url": "https://vk.com/wall-83492255_394588",
+      "images": [
+        "https://sun9-63.vkuserphoto.ru/s/v1/ig2/V3e4_j8QPL6WvvFzyQuOBx_ArWPqhwb_yng6PS8Z-DsJuGighwBWmV7Xeax5fzOa6GLPlzcW1ND0wpTamp3ZXUB3.jpg?quality=96&as=32x27,48x40,72x60,108x91,160x134,240x201,360x302,480x402,540x453,640x537,720x604,1080x905,1280x1073,1440x1207,1999x1676&from=bu&cs=1999x0"
+      ],
+      "added_at": "2026-12-05T22:39:28.310406+00:00"
+    },
+    {
+      "id": "tg_ithumor_16208",
+      "source_id": "tg_ithumor",
+      "content": "",
+      "rating": 12196,
+      "images": [
+        "https://quotes-api.rustasmand.workers.dev/images/tg_ithumor_16208.jpg"
+      ],
+      "original_url": "https://t.me/ithumor/16208",
+      "added_at": "2026-12-05T22:39:28.310406+00:00",
+      "type": "image"
+    },
+    {
+      "id": "vk_smeh_u_rechki_160156",
+      "source_id": "vk_smeh_u_rechki",
+      "type": "mixed",
+      "content": "#Смехуречки #Приколы #Смех #Юмор #Ржака",
+      "rating": 3,
+      "original_url": "https://vk.com/wall-146746714_160156",
+      "images": [
+        "https://sun9-63.vkuserphoto.ru/s/v1/ig2/0BQk9TlQDjXgB0l9YXL1Z03QxSuuaNoD_cVSuCHR9RLe0qZR4iv5ZTZSu6wBUxlO-3JoUVbw30WLdGnpouLEf2eACgdgUQ.jpg?quality=96&as=32x27,48x40,72x61,108x91,160x135,240x202,360x303,480x404,540x454,624x525&from=bu&cs=624x0"
+      ],
+      "added_at": "2026-12-05T22:39:28.310406+00:00"
+    },
+    {
+      "id": "vk_ygapchik_560220",
       "source_id": "vk_ygapchik",
       "type": "image",
       "content": "",
       "rating": 1,
-      "original_url": "https://vk.com/wall-59595086_560215",
+      "original_url": "https://vk.com/wall-59595086_560220",
       "images": [
-        "https://sun9-45.vkuserphoto.ru/s/v1/ig2/qie1vumwKd8hx7s58U1ngqAuPN8qIn5mH1WlojdUhGGNmZaeTWKB4T6Y-uGSqzFkpfaLguzPhP1xA6MLwu8zHRUO2YsJFA.jpg?quality=95&crop=0,0,808,965&as=32x38,48x57,72x86,108x129,160x191,240x287,360x430,480x573,540x645,640x764,720x860,808x965&from=bu&cs=808x0"
+        "https://sun9-71.vkuserphoto.ru/s/v1/ig2/E7G1EAIozScJjDn65Fz4aE7qF2lmmhT9E-FlY0Pia-ZAMG4RBJ9-raiQeJUmyBlTUh8gx03lHMtmhe1kS8ji31r0T7T1Xw.jpg?quality=95&crop=0,0,873,878&as=32x32,48x48,72x72,108x109,160x161,240x241,360x362,480x483,540x543,640x644,720x724,873x878&from=bu&cs=873x0"
       ],
-      "added_at": "2026-12-05T21:40:01.552930+00:00"
-    },
-    {
-      "id": "vk_prikol_sms_smex_394627",
-      "source_id": "vk_prikol_sms_smex",
-      "type": "image",
-      "content": "",
-      "rating": 2,
-      "original_url": "https://vk.com/wall-83492255_394627",
-      "images": [
-        "https://sun9-6.vkuserphoto.ru/s/v1/ig2/aHwbVelWkU2gOOt9GPooIAKI0ZqJnmCrYh2fAkNkZhb1x0s-kZlGyeShy47P2bnZgIjBySo08YXCF4h-CIhz2SF_jhDqFw.jpg?quality=96&as=32x34,48x50,72x75,108x113,160x168,240x251,360x377,480x503,540x565,640x670,720x754,1080x1131&from=bu&cs=1080x0"
-      ],
-      "added_at": "2026-12-05T21:40:01.552930+00:00"
-    },
-    {
-      "id": "vk_smeh_u_rechki_160193",
-      "source_id": "vk_smeh_u_rechki",
-      "type": "mixed",
-      "content": "#Смехуречки #Приколы #Смех #Юмор #Ржака",
-      "rating": 1,
-      "original_url": "https://vk.com/wall-146746714_160193",
-      "images": [
-        "https://sun9-81.vkuserphoto.ru/s/v1/ig2/aEIiwWV1CPL0yeuuHV_kPd1MTGTjSzyAPt0joY2ebTeKdf64Iv6GSlGNFyyVZi6yD5H7VpENP73IFgkQEGpkcx00.jpg?quality=96&as=32x40,48x60,72x91,108x136,160x201,240x302,360x453,480x604,540x679,640x805,720x905,1080x1358,1099x1382&from=bu&cs=1099x0"
-      ],
-      "added_at": "2026-12-05T21:40:01.552930+00:00"
+      "added_at": "2026-12-05T22:39:28.310406+00:00"
     }
   ]
 }
