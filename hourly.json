@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05T11:46:22.248731+00:00",
+  "updated_at": "2026-12-05T12:49:02.695434+00:00",
   "sources": [
     {
       "id": "bashorg_rf",
@@ -54,148 +54,52 @@
   ],
   "quotes": [
     {
-      "id": "bash_470057",
-      "source_id": "bashorg_rf",
-      "type": "text",
-      "content": "softwarer> \"люди читают жопой\" (ц)\nau3> А чем же еще читать ваши опусы?\nsoftwarer> Лично я предпочитаю ходить ногами, делать руками, думать мозгами, кушать ртом и срать жопой. Но любой неадекватный человек, безусловно, имеет полное и неотъемлемое право поступать строго наоборот.",
-      "rating": 2,
-      "original_url": "https://башорг.рф/quote/470057",
-      "added_at": "2026-12-05T11:46:22.248731+00:00"
-    },
-    {
-      "id": "vk_prikol_sms_smex_394405",
-      "source_id": "vk_prikol_sms_smex",
-      "type": "image",
-      "content": "",
-      "rating": 15,
-      "original_url": "https://vk.com/wall-83492255_394405",
-      "images": [
-        "https://sun9-54.vkuserphoto.ru/s/v1/ig2/Zb4-TO2ds7mbqTBxl1co6quxov5ATpyc3QCoO52vBnbqDUthLO6ub4FZPE6dyBcs4VReNHzFWoE4fhwar32c5y_BU9my4Q.jpg?quality=96&as=32x32,48x48,72x72,108x108,160x160,240x240,360x360,480x480,540x540,640x640,700x700&from=bu&cs=700x0"
-      ],
-      "added_at": "2026-12-05T11:46:22.248731+00:00"
-    },
-    {
-      "id": "tg_ithumor_16205",
-      "source_id": "tg_ithumor",
-      "content": "",
-      "rating": 11045,
-      "images": [
-        "https://quotes-api.rustasmand.workers.dev/images/tg_ithumor_16205.jpg"
-      ],
-      "original_url": "https://t.me/ithumor/16205",
-      "added_at": "2026-12-05T11:46:22.248731+00:00",
-      "type": "image"
-    },
-    {
-      "id": "vk_jokesss_422277",
-      "source_id": "vk_jokesss",
-      "type": "image",
-      "content": "",
-      "rating": 1093,
-      "original_url": "https://vk.com/wall-28468381_422277",
-      "images": [
-        "https://sun9-46.vkuserphoto.ru/s/v1/ig2/HngNlOi2-5lw2J97MhKudidaMZ0zJY33CxzkiNgUTShXBuyFn6NUVTr-jCEKDdFtRBEmT9DRXvgxB2vLf90ojOahr8pA2w.jpg?quality=95&crop=1,0,992,992&as=32x32,48x48,72x72,108x108,160x160,240x240,360x360,480x480,540x540,640x640,720x720,992x992&from=bu&cs=992x0"
-      ],
-      "added_at": "2026-12-05T11:46:22.248731+00:00"
-    },
-    {
-      "id": "tg_ithumor_16193",
-      "source_id": "tg_ithumor",
-      "content": "",
-      "rating": 12224,
-      "images": [
-        "https://quotes-api.rustasmand.workers.dev/images/tg_ithumor_16193.jpg"
-      ],
-      "original_url": "https://t.me/ithumor/16193",
-      "added_at": "2026-12-05T11:46:22.248731+00:00",
-      "type": "image"
-    },
-    {
-      "id": "bash_470097",
-      "source_id": "bashorg_rf",
-      "type": "text",
-      "content": "- Здравствуйте, у вас какие-то проблемы на канале? У меня интернет пропал.\n- Здравствуйте! Давайте проверим оборудование! Какого цвета лампочка на роутере?\n- Это не лампочка, это адресный RGB-светодиод.\n- Понятно. У нас какие-то проблемы на канале.",
-      "rating": 134,
-      "original_url": "https://башорг.рф/quote/470097",
-      "added_at": "2026-12-05T11:46:22.248731+00:00"
-    },
-    {
-      "id": "vk_ygapchik_559967",
-      "source_id": "vk_ygapchik",
-      "type": "image",
-      "content": "",
-      "rating": 15,
-      "original_url": "https://vk.com/wall-59595086_559967",
-      "images": [
-        "https://sun9-55.vkuserphoto.ru/s/v1/ig2/usV9TctG9OziTgOUniuhzVRhUdcpj4vWzUvwjdQ8UTNrRwU4qEgSiHFTQMGYwne4N0vlCCr2K4w2O8RDMzaIMIw5VZ7V5A.jpg?quality=95&crop=0,0,794,1029&as=32x41,48x62,72x93,108x140,160x207,240x311,360x467,480x622,540x700,640x829,720x933,794x1029&from=bu&cs=794x0"
-      ],
-      "added_at": "2026-12-05T11:46:22.248731+00:00"
-    },
-    {
-      "id": "bash_470099",
-      "source_id": "bashorg_rf",
-      "type": "text",
-      "content": "Груш я не ем. Я узнала, чем их околачивают...",
-      "rating": 42,
-      "original_url": "https://башорг.рф/quote/470099",
-      "added_at": "2026-12-05T11:46:22.248731+00:00"
-    },
-    {
-      "id": "vk_smeh_u_rechki_160176",
+      "id": "vk_smeh_u_rechki_160146",
       "source_id": "vk_smeh_u_rechki",
       "type": "mixed",
       "content": "#Смехуречки #Приколы #Смех #Юмор #Ржака",
-      "rating": 1,
-      "original_url": "https://vk.com/wall-146746714_160176",
-      "images": [
-        "https://sun9-87.vkuserphoto.ru/s/v1/ig2/KRyGq7XZYewkX7wG8OavKyCaPaLfBIz5lg0ZA11KAHUoYuP-v1cmCuRxT1HLz9P5iSkD7r3dNszBB1jvquHphLm9.jpg?quality=96&as=32x36,48x54,72x82,108x122,160x181,240x272,360x408,480x544,540x612,640x725,717x812&from=bu&cs=717x0"
-      ],
-      "added_at": "2026-12-05T11:46:22.248731+00:00"
-    },
-    {
-      "id": "vk_jokesss_422386",
-      "source_id": "vk_jokesss",
-      "type": "image",
-      "content": "",
-      "rating": 1,
-      "original_url": "https://vk.com/wall-28468381_422386",
-      "images": [
-        "https://sun9-16.vkuserphoto.ru/s/v1/ig2/BAc-kzUTiV5NaycObw6LWdJPv8IaCY8Sg7IodjkIy92XfcgOxreHmDGlfV0PH8AOLkR3IAA9TK6Wf_42l5HjPdiXVXRAaw.jpg?quality=95&crop=0,0,825,825&as=32x32,48x48,72x72,108x108,160x160,240x240,360x360,480x480,540x540,640x640,720x720,825x825&from=bu&cs=825x0"
-      ],
-      "added_at": "2026-12-05T11:46:22.248731+00:00"
-    },
-    {
-      "id": "vk_prikol_sms_smex_394450",
-      "source_id": "vk_prikol_sms_smex",
-      "type": "image",
-      "content": "",
       "rating": 15,
-      "original_url": "https://vk.com/wall-83492255_394450",
+      "original_url": "https://vk.com/wall-146746714_160146",
       "images": [
-        "https://sun9-55.vkuserphoto.ru/s/v1/ig2/_oCGj3FVzO7axmSsX4tvGAgVD8cZ_F_poEABkiDVwwNcZ6DAot8jgmQnlSFmvQalGgKZMBsnWxwISPmAB49sN_SjH_bQpA.jpg?quality=96&as=32x28,48x43,72x64,108x96,160x142,240x213,360x319,480x426,540x479,640x568,720x639,1080x958,1280x1136,1440x1278,1999x1774&from=bu&cs=1999x0"
+        "https://sun9-38.vkuserphoto.ru/s/v1/ig2/XEg3rD2IGIITPage1WcT_UDLknu-DtSTDyCR_KJpra9hq-QlRPrimI4AFEeyhmfb7VBfeebUceanxQkqYPSKjInk.jpg?quality=96&as=32x32,48x48,72x72,108x108,160x160,240x240,360x360,480x480,540x540,621x621&from=bu&cs=621x0"
       ],
-      "added_at": "2026-12-05T11:46:22.248731+00:00"
+      "added_at": "2026-12-05T12:49:02.695434+00:00"
     },
     {
-      "id": "tg_ithumor_16210",
+      "id": "vk_ostroumor_875204",
+      "source_id": "vk_ostroumor",
+      "type": "image",
+      "content": "",
+      "rating": 421,
+      "original_url": "https://vk.com/wall-93463988_875204",
+      "images": [
+        "https://sun9-49.vkuserphoto.ru/s/v1/ig2/VvKv3aD06VJrd4MImTWhglcHXsA4xRRboSJoEAyLVe7jKd02cnewwnU4Wc9dQ18xgT2q6R6VFO4hgkCrTiOv73T4.jpg?quality=96&as=32x32,48x48,72x72,108x108,160x160,240x240,360x360,480x480,540x540,640x640,720x720,765x765&from=bu&cs=765x0"
+      ],
+      "added_at": "2026-12-05T12:49:02.695434+00:00"
+    },
+    {
+      "id": "vk_ygapchik_559987",
+      "source_id": "vk_ygapchik",
+      "type": "image",
+      "content": "",
+      "rating": 7,
+      "original_url": "https://vk.com/wall-59595086_559987",
+      "images": [
+        "https://sun9-39.vkuserphoto.ru/s/v1/ig2/PQx4eQscVzs8ZOjnCGL6mxSwZw3d3eArbeUIkUzXa9Xesmt3sY3wgOLJtstuIUTcxAwLWYZPoT_6V7JQdC8dDBPus9OUCQ.jpg?quality=95&crop=0,0,807,805&as=32x32,48x48,72x72,108x108,160x160,240x239,360x359,480x479,540x539,640x638,720x718,807x805&from=bu&cs=807x0"
+      ],
+      "added_at": "2026-12-05T12:49:02.695434+00:00"
+    },
+    {
+      "id": "tg_ithumor_16219",
       "source_id": "tg_ithumor",
       "content": "",
-      "rating": 9889,
+      "rating": 2185,
       "images": [
-        "https://quotes-api.rustasmand.workers.dev/images/tg_ithumor_16210.jpg"
+        "https://quotes-api.rustasmand.workers.dev/images/tg_ithumor_16219.jpg"
       ],
-      "original_url": "https://t.me/ithumor/16210",
-      "added_at": "2026-12-05T11:46:22.248731+00:00",
+      "original_url": "https://t.me/ithumor/16219",
+      "added_at": "2026-12-05T12:49:02.695434+00:00",
       "type": "image"
-    },
-    {
-      "id": "bash_470098",
-      "source_id": "bashorg_rf",
-      "type": "text",
-      "content": "Для экстравертов в аду уготовлен отдельный котёл. Для интровертов - общий.",
-      "rating": 123,
-      "original_url": "https://башорг.рф/quote/470098",
-      "added_at": "2026-12-05T11:46:22.248731+00:00"
     }
   ]
 }
