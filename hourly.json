@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08T10:01:12.417458+00:00",
+  "updated_at": "2026-12-08T10:39:38.514305+00:00",
   "sources": [
     {
       "id": "bashorg_rf",
@@ -50,157 +50,26 @@
       "id": "tg_korporatcyazla",
       "title": "Корпорация смеха | Юмор (TG)",
       "platform": "telegram"
+    },
+    {
+      "id": "crew_promo",
+      "title": "Бортовой журнал • Бройлер-747",
+      "platform": "promo"
     }
   ],
-  "quotes": [
+  "donations": [
     {
-      "id": "vk_prikol_sms_smex_394654",
-      "source_id": "vk_prikol_sms_smex",
-      "type": "image",
-      "content": "",
-      "rating": 7,
-      "original_url": "https://vk.com/wall-83492255_394654",
-      "images": [
-        "https://sun9-68.vkuserphoto.ru/s/v1/ig2/tVHK_fSbovIPacS0S7bxKLdbAI2pSD5qyDzRRN5TJKVxgSYXksSE2TxcQ1CPPc_Me4nK2-20CckHFcPIqXz-wMndCCENnQ.jpg?quality=96&as=32x18,48x27,72x41,108x61,160x90,240x135,360x203,480x270,540x304,640x360,693x390&from=bu&cs=693x0"
-      ],
-      "added_at": "2026-12-08T10:01:12.417458+00:00"
+      "id": "cloudtips",
+      "title": "CloudTips",
+      "subtitle": "Чаевые экипажу по СБП и картой",
+      "url": "https://cloudtips.ru"
     },
     {
-      "id": "vk_prikol_sms_smex_394669",
-      "source_id": "vk_prikol_sms_smex",
-      "type": "image",
-      "content": "",
-      "rating": 1,
-      "original_url": "https://vk.com/wall-83492255_394669",
-      "images": [
-        "https://sun9-39.vkuserphoto.ru/s/v1/ig2/cFLlhfARtV9M3QTEGuloZcs4RgfFF0mCEoeqqfDmy2_32-VB4JPJ7p3kl5HvgtfRpCaLUp3ebbBVyGpdL92l8GKsw16O5Q.jpg?quality=96&as=32x38,48x57,72x85,108x128,160x190,240x284,360x427,480x569,540x640,640x759,675x800&from=bu&cs=675x0"
-      ],
-      "added_at": "2026-12-08T10:01:12.417458+00:00"
-    },
-    {
-      "id": "vk_ygapchik_561254",
-      "source_id": "vk_ygapchik",
-      "type": "image",
-      "content": "",
-      "rating": 1,
-      "original_url": "https://vk.com/wall-59595086_561254",
-      "images": [
-        "https://sun9-69.vkuserphoto.ru/s/v1/ig2/HfAePDlt-ehRpE9-tou12IiPWs6K5R0trcDs1_WwQ1ogKS4Qy5PYIDnKGvewsDkiUeJRByZNrRH9Jogi-552zZTo.jpg?quality=95&crop=0,0,690,626&as=32x29,48x44,72x65,108x98,160x145,240x218,360x327,480x435,540x490,640x581,690x626&from=bu&cs=690x0"
-      ],
-      "added_at": "2026-12-08T10:01:12.417458+00:00"
-    },
-    {
-      "id": "vk_jokesss_422269",
-      "source_id": "vk_jokesss",
-      "type": "image",
-      "content": "",
-      "rating": 3432,
-      "original_url": "https://vk.com/wall-28468381_422269",
-      "images": [
-        "https://sun9-46.vkuserphoto.ru/s/v1/ig2/nhiskku4fq5mv5KTWv3OFual9Nwn--JHi_A-eoh7DWWK8rWN3L8DLDE8ZS4oOXjlvoqNgwEE5-J6dNnljabX522ak5AoKw.jpg?quality=95&crop=0,0,1080,1350&as=32x40,48x60,72x90,108x135,160x200,240x300,360x450,480x600,540x675,640x800,720x900,1080x1350&from=bu&cs=1080x0"
-      ],
-      "added_at": "2026-12-08T10:01:12.417458+00:00"
-    },
-    {
-      "id": "tg_ithumor_16214",
-      "source_id": "tg_ithumor",
-      "content": "",
-      "rating": 12563,
-      "images": [
-        "https://quotes-api.rustasmand.workers.dev/images/tg_ithumor_16214.jpg"
-      ],
-      "original_url": "https://t.me/ithumor/16214",
-      "added_at": "2026-12-08T10:01:12.417458+00:00",
-      "type": "image"
-    },
-    {
-      "id": "vk_smeh_u_rechki_160295",
-      "source_id": "vk_smeh_u_rechki",
-      "type": "mixed",
-      "content": "#Смехуречки #Приколы #Смех #Юмор #Ржака",
-      "rating": 0,
-      "original_url": "https://vk.com/wall-146746714_160295",
-      "images": [
-        "https://sun9-54.vkuserphoto.ru/s/v1/ig2/75vInActCkwp8ldpSZTIkIDoHKEAe7dOi1CfSwWDo_BvItjjxFgEgYtC4PvYy18727wfLDyk3vLMpfq_AK3kgEWk.jpg?quality=96&as=32x49,48x73,72x109,108x164,160x243,240x364,360x546,480x728,540x819,640x971,720x1092,1080x1639,1098x1666&from=bu&cs=1098x0",
-        "https://sun9-55.vkuserphoto.ru/s/v1/ig2/UA4w8-AgKsvtokxVSZ-zW6Jhh2W_48k5XzBb-eR2Iov0SDq2N9Ym2bPwNrdcQgSUdCTM2L9uBkxQwYG6ux9cd6VO.jpg?quality=96&as=32x48,48x72,72x107,108x161,160x239,240x358,360x537,480x716,540x806,640x955,720x1074,1080x1611,1191x1777&from=bu&cs=1191x0",
-        "https://sun9-38.vkuserphoto.ru/s/v1/ig2/u36O4RaNHUyKGAZ5vm7bseKNIKE_oq80PLhVEpNwPviHYySDjDVRFVU9DJK7N3nB-Y4Y2AN82iuwm_2wnz8n-rh0.jpg?quality=96&as=32x47,48x71,72x107,108x160,160x237,240x356,360x534,480x712,540x801,640x950,720x1069,1080x1603,1196x1775&from=bu&cs=1196x0",
-        "https://sun9-8.vkuserphoto.ru/s/v1/ig2/kEdRtPvU0LnX-GcX-BojcGuDQJKZwoyuXMKDH02G3UKKVtJChvCJ9oaQEJx_zSMOFqW7WzwUUcRMbnLLr5ZdPFMwSDyvmg.jpg?quality=96&as=32x47,48x71,72x106,108x159,160x236,240x354,360x532,480x709,540x798,640x945,720x1063,1080x1595,1214x1793&from=bu&cs=1214x0",
-        "https://sun9-46.vkuserphoto.ru/s/v1/ig2/x0KHDCbhPdmQMU9ceKEj3_7mIitvqA1PS2DXUtDHVfOq8JB_SGh47J54JOvfETLKmgE2V0bHoTw6yu8ltAhtGU8M.jpg?quality=96&as=32x49,48x73,72x109,108x164,160x243,240x365,360x547,480x729,540x820,640x972,720x1094,1080x1641,1192x1811&from=bu&cs=1192x0",
-        "https://sun9-8.vkuserphoto.ru/s/v1/ig2/7eQclt8GUffUyG7-fhQKoUlHPqXWdO_nHHVxZAYeMrRScZEuYFVogzbekeuWiDNT4vgaRrjF1OOQmXAdOT6O4ggpF3sH2Q.jpg?quality=96&as=32x48,48x72,72x108,108x161,160x239,240x359,360x538,480x717,540x807,640x956,720x1076,1080x1614,1192x1781&from=bu&cs=1192x0",
-        "https://sun9-71.vkuserphoto.ru/s/v1/ig2/RYJsjSYrfEOPeFL8l8xk6Tvsc2m4_-jQ2Boi61Yvcjqisau6XLiOOrQVOhmL3RW2a81vBWXa1V0AlMCSC2pj3oww.jpg?quality=96&as=32x48,48x72,72x107,108x161,160x238,240x358,360x537,480x715,540x805,640x954,720x1073,1080x1610,1207x1799&from=bu&cs=1207x0",
-        "https://sun9-64.vkuserphoto.ru/s/v1/ig2/7d0iVt-rm_HnaZucuvYNXBOX5VfORYgNLpqcCR71zryApoE1pCumMhNoDgrXVpRZbnRdJGad1pT9zJSG1zhY8kAeQQHVYQ.jpg?quality=96&as=32x48,48x72,72x108,108x162,160x240,240x360,360x540,480x720,540x810,640x960,720x1080,1080x1620,1207x1811&from=bu&cs=1207x0",
-        "https://sun9-46.vkuserphoto.ru/s/v1/ig2/7fK6ruvD75RTlNEdMmSO4eKDYfCGbsY5oW7Y09yA8T3pofzS7Vp64l5wJCAVV3Ck0TJ6B7INxJyqixccHCEKwC5T.jpg?quality=96&as=32x48,48x72,72x108,108x162,160x240,240x361,360x541,480x721,540x811,640x962,720x1082,1080x1623,1204x1809&from=bu&cs=1204x0"
-      ],
-      "added_at": "2026-12-08T10:01:12.417458+00:00"
-    },
-    {
-      "id": "vk_ygapchik_561235",
-      "source_id": "vk_ygapchik",
-      "type": "image",
-      "content": "",
-      "rating": 13,
-      "original_url": "https://vk.com/wall-59595086_561235",
-      "images": [
-        "https://sun9-16.vkuserphoto.ru/s/v1/ig2/PQ5zozbt1-39s4gCPRnMJYZUqkuGOMVUYdMZ3f6hDm9zRd61F32DqSzlxG_ZHaebHcm3Hi8H6LMrs-5PuhQhmqV_.jpg?quality=95&crop=0,0,807,839&as=32x33,48x50,72x75,108x112,160x166,240x250,360x374,480x499,540x561,640x665,720x749,807x839&from=bu&cs=807x0"
-      ],
-      "added_at": "2026-12-08T10:01:12.417458+00:00"
-    },
-    {
-      "id": "tg_ithumor_16228",
-      "source_id": "tg_ithumor",
-      "content": "",
-      "rating": 11002,
-      "images": [
-        "https://quotes-api.rustasmand.workers.dev/images/tg_ithumor_16228.jpg"
-      ],
-      "original_url": "https://t.me/ithumor/16228",
-      "added_at": "2026-12-08T10:01:12.417458+00:00",
-      "type": "image"
-    },
-    {
-      "id": "vk_ostroumor_875725",
-      "source_id": "vk_ostroumor",
-      "type": "image",
-      "content": "",
-      "rating": 695,
-      "original_url": "https://vk.com/wall-93463988_875725",
-      "images": [
-        "https://sun9-55.vkuserphoto.ru/s/v1/ig2/vhXDRz8ZQQRK7KAlPr-YSNbZyqazA-BnArvhVhTm7TdJb1BihQIM8qbOjp8OLcFUp8gFpizD6x9SGT-td_VSqdVJJsrFuQ.jpg?quality=95&crop=0,0,790,765&as=32x31,48x46,72x70,108x105,160x155,240x232,360x349,480x465,540x523,640x620,720x697,790x765&from=bu&cs=790x0"
-      ],
-      "added_at": "2026-12-08T10:01:12.417458+00:00"
-    },
-    {
-      "id": "bash_470103",
-      "source_id": "bashorg_rf",
-      "type": "text",
-      "content": "Готовить - это просто: идёт пар - готовится, пошёл дым - готово!\n- А соль когда бросать?",
-      "rating": 46,
-      "original_url": "https://башорг.рф/quote/470103",
-      "added_at": "2026-12-08T10:01:12.417458+00:00"
-    },
-    {
-      "id": "vk_ostroumor_876270",
-      "source_id": "vk_ostroumor",
-      "type": "image",
-      "content": "",
-      "rating": 0,
-      "original_url": "https://vk.com/wall-93463988_876270",
-      "images": [
-        "https://sun9-2.vkuserphoto.ru/s/v1/ig2/Cr1b0TDqW3axku8F97Q5o8Ao64Z53Ag3zkqNAje9Qf1MygpRsqLsQrIJnwPUVpCJgtAWefYDZV0-GCtviyVJCZRf.jpg?quality=96&as=32x32,48x48,72x72,108x108,160x160,240x240,360x360,480x480,540x540,640x640,720x720,765x765&from=bu&cs=765x0"
-      ],
-      "added_at": "2026-12-08T10:01:12.417458+00:00"
-    },
-    {
-      "id": "vk_smeh_u_rechki_160258",
-      "source_id": "vk_smeh_u_rechki",
-      "type": "mixed",
-      "content": "#Смехуречки #Приколы #Смех #Юмор #Ржака",
-      "rating": 4,
-      "original_url": "https://vk.com/wall-146746714_160258",
-      "images": [
-        "https://sun9-50.vkuserphoto.ru/s/v1/ig2/Evqcllrsn6AkKPpTx6pAzHAFgD7vW7buGKCKFX5qkjCKMSDbownPjzRWEMdfuhThX8S76qLBKUzp4zGPEMvzXUfs9FWrJQ.jpg?quality=96&as=32x40,48x60,72x90,108x136,160x201,240x301,360x452,480x603,520x653&from=bu&cs=520x0"
-      ],
-      "added_at": "2026-12-08T10:01:12.417458+00:00"
+      "id": "yoomoney",
+      "title": "ЮMoney",
+      "subtitle": "Перевод на топливо для Бройлера-747",
+      "url": "https://yoomoney.ru"
     }
-  ]
+  ],
+  "quotes": []
 }
