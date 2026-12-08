@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08T17:53:58.212460+00:00",
+  "updated_at": "2026-12-08T18:51:18.786608+00:00",
   "sources": [
     {
       "id": "bashorg_rf",
@@ -73,16 +73,99 @@
   ],
   "quotes": [
     {
-      "id": "vk_prikol_sms_smex_394675",
+      "id": "tg_ithumor_16237",
+      "source_id": "tg_ithumor",
+      "content": "",
+      "rating": 1430,
+      "images": [
+        "https://quotes-api.rustasmand.workers.dev/images/tg_ithumor_16237.jpg"
+      ],
+      "original_url": "https://t.me/ithumor/16237",
+      "added_at": "2026-12-08T18:51:18.786608+00:00",
+      "type": "image"
+    },
+    {
+      "id": "tg_uboiny_yumor_59895",
+      "source_id": "tg_uboiny_yumor",
+      "content": "",
+      "rating": 931,
+      "images": [
+        "https://quotes-api.rustasmand.workers.dev/images/tg_uboiny_yumor_59895.jpg"
+      ],
+      "original_url": "https://t.me/Yumor/59895",
+      "added_at": "2026-12-08T18:51:18.786608+00:00",
+      "type": "image"
+    },
+    {
+      "id": "tg_ithumor_16217",
+      "source_id": "tg_ithumor",
+      "content": "",
+      "rating": 11950,
+      "images": [
+        "https://quotes-api.rustasmand.workers.dev/images/tg_ithumor_16217.jpg"
+      ],
+      "original_url": "https://t.me/ithumor/16217",
+      "added_at": "2026-12-08T18:51:18.786608+00:00",
+      "type": "image"
+    },
+    {
+      "id": "vk_prikol_sms_smex_394645",
+      "source_id": "vk_prikol_sms_smex",
+      "type": "image",
+      "content": "",
+      "rating": 6,
+      "original_url": "https://vk.com/wall-83492255_394645",
+      "images": [
+        "https://sun9-52.vkuserphoto.ru/s/v1/ig2/0uxqb8yZhpJMmymRYvt9B3Y8XtJY0xV1BjQo44dodULRtihrJ2hUfybeXBUZpFYpPBrOhGeBq1gpRj6bx6MooU7Y.jpg?quality=96&as=32x38,48x57,72x86,108x129,160x191,240x287,360x430,480x573,540x645,640x764,700x836&from=bu&cs=700x0"
+      ],
+      "added_at": "2026-12-08T18:51:18.786608+00:00"
+    },
+    {
+      "id": "vk_smeh_u_rechki_160274",
+      "source_id": "vk_smeh_u_rechki",
+      "type": "mixed",
+      "content": "#Смехуречки #Приколы #Смех #Юмор #Ржака",
+      "rating": 8,
+      "original_url": "https://vk.com/wall-146746714_160274",
+      "images": [
+        "https://sun9-47.vkuserphoto.ru/s/v1/ig2/R-ugEOkjOEK00bZ7h4_H_pnIWXgAfWg_eJ9EFMZ5uNEC2NIWezGWyS0okmm1Pvs33Hb1gJABqV2F6OfITwQ0k2F3.jpg?quality=96&as=32x25,48x37,72x56,108x84,160x125,240x187,360x281,480x375,540x421,640x499,720x562,769x600&from=bu&cs=769x0"
+      ],
+      "added_at": "2026-12-08T18:51:18.786608+00:00"
+    },
+    {
+      "id": "vk_ygapchik_561475",
+      "source_id": "vk_ygapchik",
+      "type": "image",
+      "content": "",
+      "rating": 10,
+      "original_url": "https://vk.com/wall-59595086_561475",
+      "images": [
+        "https://sun9-46.vkuserphoto.ru/s/v1/ig2/Vc1Re5J9hSWiJW0yYFiOrVh-ENgqT-H4I56ysmI11CmpSt3IdRpOqP4mDGnmLlEB1wLtPY5Nxkwvy0-rwV9d4T9-.jpg?quality=95&crop=0,0,808,1053&as=32x42,48x63,72x94,108x141,160x209,240x313,360x469,480x626,540x704,640x834,720x938,808x1053&from=bu&cs=808x0"
+      ],
+      "added_at": "2026-12-08T18:51:18.786608+00:00"
+    },
+    {
+      "id": "vk_prikol_sms_smex_394659",
       "source_id": "vk_prikol_sms_smex",
       "type": "image",
       "content": "",
       "rating": 1,
-      "original_url": "https://vk.com/wall-83492255_394675",
+      "original_url": "https://vk.com/wall-83492255_394659",
       "images": [
-        "https://sun9-4.vkuserphoto.ru/s/v1/ig2/BCdFQksHbyS8m_f7rWXYu-bsA2OAE2ixAHxWrr7MXSv4xeRj5UYVfUTI-0S3jCdmz6epj2AG5jXN6WUtrXoGS2Zrqo889w.jpg?quality=96&as=32x21,48x32,72x47,108x71,160x105,240x158,360x237,480x316,540x355,640x421,720x474,1080x711&from=bu&cs=1080x0"
+        "https://sun9-39.vkuserphoto.ru/s/v1/ig2/D2S_v2fenw68nS4ZkwyGde8oceDbsh2AEFlXD_ABixrCOhRCQZWgXKV0O9gKJw2AvOdqReuF-IvSj7AHoJ3etVIW.jpg?quality=96&as=32x29,48x44,72x66,108x100,160x147,240x221,360x332,480x442,540x498,640x590,720x663,828x763&from=bu&cs=828x0"
       ],
-      "added_at": "2026-12-08T17:53:58.212460+00:00"
+      "added_at": "2026-12-08T18:51:18.786608+00:00"
+    },
+    {
+      "id": "promo_yoomoney_crew_tips_2",
+      "source_id": "crew_promo",
+      "type": "text",
+      "content": "Говорит командир корабля: ваш полёт проходит в штатном режиме без рекламы на весь экран.\n\nПоддержать работу бортовых систем и выход свежих рейсов можно добровольными чаевыми экипажу.",
+      "rating": 999999,
+      "original_url": "https://yoomoney.ru",
+      "added_at": "2026-12-08T18:51:18.786608+00:00",
+      "is_promo": true,
+      "promo_button_text": "Оставить чаевые экипажу (ЮMoney)"
     }
   ]
 }
