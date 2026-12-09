@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09T09:10:55.950595+00:00",
+  "updated_at": "2026-12-09T09:19:25.442024+00:00",
   "sources": [
     {
       "id": "bashorg_rf",
@@ -52,18 +52,5 @@
       "platform": "telegram"
     }
   ],
-  "quotes": [
-    {
-      "id": "vk_prikol_sms_smex_394685",
-      "source_id": "vk_prikol_sms_smex",
-      "type": "image",
-      "content": "",
-      "rating": 0,
-      "original_url": "https://vk.com/wall-83492255_394685",
-      "images": [
-        "https://sun9-7.vkuserphoto.ru/s/v1/ig2/DifBExto9DdVqINlMgnfsAEBQrohVu6agk6a9QCw7v-t64ktt0yAUj6iPVTJ_aBENB2aodqLxGBfAm9jcIaWRGAN.jpg?quality=96&as=32x43,48x64,72x96,108x144,160x213,240x320,360x480,480x640,540x720,640x854,720x960,1075x1434&from=bu&cs=1075x0"
-      ],
-      "added_at": "2026-12-09T09:10:55.950595+00:00"
-    }
-  ]
+  "quotes": []
 }

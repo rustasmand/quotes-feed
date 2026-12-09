@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-09T09:10:55.950595+00:00",
+  "updated_at": "2026-12-09T09:19:25.442024+00:00",
   "enabled": true,
   "first_position": 7,
   "repeat_every": 25,
-  "buttons": [
+  "donation_links": [
     {
       "id": "cloudtips",
       "title": "CloudTips",
