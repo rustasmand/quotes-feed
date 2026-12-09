@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09T08:53:36.506910+00:00",
+  "updated_at": "2026-12-09T09:00:48.535183+00:00",
   "sources": [
     {
       "id": "bashorg_rf",
@@ -54,175 +54,36 @@
   ],
   "quotes": [
     {
-      "id": "tg_ithumor_16227",
-      "source_id": "tg_ithumor",
-      "content": "",
-      "rating": 10832,
-      "images": [
-        "https://quotes-api.rustasmand.workers.dev/images/tg_ithumor_16227.jpg"
-      ],
-      "original_url": "https://t.me/ithumor/16227",
-      "added_at": "2026-12-09T08:53:36.506910+00:00",
-      "type": "image"
-    },
-    {
-      "id": "bash_470105",
-      "source_id": "bashorg_rf",
-      "type": "text",
-      "content": "Нашел в архивах цитату за 2013 год.\nxxx: бритва - на зарядке, щетка - на зарядке, телефон - на зарядке.\nxxx: собираясь заняться уборкой, подхожу к пылесосу и вижу, что он не подключен к сети, думаю - бляяя... забыл пылесос зарядить!\nПривет из 2026)",
-      "rating": 52,
-      "original_url": "https://башорг.рф/quote/470105",
-      "added_at": "2026-12-09T08:53:36.506910+00:00"
-    },
-    {
-      "id": "vk_ostroumor_876221",
-      "source_id": "vk_ostroumor",
-      "type": "image",
-      "content": "",
-      "rating": 231,
-      "original_url": "https://vk.com/wall-93463988_876221",
-      "images": [
-        "https://sun9-16.vkuserphoto.ru/s/v1/ig2/C3NHp5aEisdtksGGpveKT40QYBAMaQeg1wUp7Yw9utOMg4C5pslJVcO-DeKjffs58IZsbrCzlH7OxrVyfQ86P44z.jpg?quality=96&as=32x32,48x48,72x72,108x108,160x160,240x240,360x360,480x480,540x540,640x640,720x720,765x765&from=bu&cs=765x0"
-      ],
-      "added_at": "2026-12-09T08:53:36.506910+00:00"
-    },
-    {
-      "id": "vk_ostroumor_876503",
-      "source_id": "vk_ostroumor",
-      "type": "image",
-      "content": "",
-      "rating": 14,
-      "original_url": "https://vk.com/wall-93463988_876503",
-      "images": [
-        "https://sun9-64.vkuserphoto.ru/s/v1/ig2/wB_NcJ9jV61Aiie6yB75riXeE1dRG3576ytHMhaTZ1waa0WhTP9M7GFWXu4moDHA_3FLMS8FR3kfvkHkFFcXvKwtAPhaeg.jpg?quality=96&as=32x32,48x48,72x72,108x108,160x160,240x240,360x360,480x480,540x540,640x640,720x720,765x765&from=bu&cs=765x0"
-      ],
-      "added_at": "2026-12-09T08:53:36.506910+00:00"
-    },
-    {
-      "id": "bash_470104",
-      "source_id": "bashorg_rf",
-      "type": "text",
-      "content": "xxx> А, ну и нас новый кондиционер\nyyy> ...ты же сказала что до зп потерпишь))\nxxx> Просто вчера Дима по магазинам ходил, а я в запаре на работке\nxxx> Вспомнила, что закончился кондиционер для белья\nxxx> Ну и написала ему \"купи кондиционер\"...",
-      "rating": 74,
-      "original_url": "https://башорг.рф/quote/470104",
-      "added_at": "2026-12-09T08:53:36.506910+00:00"
-    },
-    {
-      "id": "vk_ygapchik_561646",
-      "source_id": "vk_ygapchik",
-      "type": "image",
-      "content": "",
-      "rating": 13,
-      "original_url": "https://vk.com/wall-59595086_561646",
-      "images": [
-        "https://sun9-71.vkuserphoto.ru/s/v1/ig2/ejRYoK7YpXIcLprpZt-8hjKbiRcVFwBqrffL2OUfKsLZBP4ktdcGmuDG2fNAiiiBh9k7Uu87PQHMDrlC5QDaMRRQuwzmcQ.jpg?quality=95&crop=0,0,1084,857&as=32x25,48x38,72x57,108x85,160x126,240x190,360x285,480x379,540x427,640x506,720x569,1080x854,1084x857&from=bu&cs=1084x0"
-      ],
-      "added_at": "2026-12-09T08:53:36.506910+00:00"
-    },
-    {
-      "id": "tg_ithumor_16234",
-      "source_id": "tg_ithumor",
-      "content": "",
-      "rating": 9025,
-      "images": [
-        "https://quotes-api.rustasmand.workers.dev/images/tg_ithumor_16234.jpg"
-      ],
-      "original_url": "https://t.me/ithumor/16234",
-      "added_at": "2026-12-09T08:53:36.506910+00:00",
-      "type": "image"
-    },
-    {
-      "id": "vk_ostroumor_875984",
-      "source_id": "vk_ostroumor",
-      "type": "image",
-      "content": "",
-      "rating": 237,
-      "original_url": "https://vk.com/wall-93463988_875984",
-      "images": [
-        "https://sun9-15.vkuserphoto.ru/s/v1/ig2/CxDUEI5TDTxS251vti-vU9Nk7XB63y2UYQssA7dgf0sV4SNp3cz4lZtF7fjEE9DCTDD6-S0rFXBioF52CZqDLlHl.jpg?quality=96&as=32x32,48x48,72x72,108x108,160x160,240x240,360x360,480x480,540x540,640x640,720x720,765x765&from=bu&cs=765x0"
-      ],
-      "added_at": "2026-12-09T08:53:36.506910+00:00"
-    },
-    {
-      "id": "vk_smeh_u_rechki_160326",
+      "id": "vk_smeh_u_rechki_160328",
       "source_id": "vk_smeh_u_rechki",
       "type": "mixed",
       "content": "#Смехуречки #Приколы #Смех #Юмор #Ржака",
       "rating": 0,
-      "original_url": "https://vk.com/wall-146746714_160326",
+      "original_url": "https://vk.com/wall-146746714_160328",
       "images": [
-        "https://sun9-45.vkuserphoto.ru/s/v1/ig2/IHDvNLQQXfhV1ZT4qZJt0bKQxD3uYW2fpsQh_dE_U9RqcTk1SqdPbrY_J0TZUZS7nP9aXYHo5Bg4wBLzr_K7lN7U.jpg?quality=96&as=32x41,48x61,72x92,108x138,160x204,240x306,360x458,480x611,516x657&from=bu&cs=516x0"
+        "https://sun9-63.vkuserphoto.ru/s/v1/ig2/m1NBEYAzygR86kk_IhLX4s9VaF-A9B0rTaQVIQpPlEBbo_1FPRyVlr3fnqJ2p1gKm-Bupi7jWTCoTCdCCMCThkIb.jpg?quality=96&as=32x32,48x48,72x72,108x109,160x161,240x241,360x362,480x482,540x543,640x643,720x724,772x776&from=bu&cs=772x0",
+        "https://sun9-81.vkuserphoto.ru/s/v1/ig2/r22OQ2-awAZjGlDQx5VCh6oYTKYrgQczMv8xcuQIz7ioezzZN-E0lEcpVJE7IaM9o5CuaX_EPSkm_S3LkX2UfR79.jpg?quality=96&as=32x32,48x48,72x72,108x107,160x159,240x239,360x358,480x478,540x537,640x637,720x716,779x775&from=bu&cs=779x0",
+        "https://sun9-68.vkuserphoto.ru/s/v1/ig2/4QO5GmholgfBxw9vi8vwevo_Cc6nJZLLhqgQZjF0JyotZokrWeavP_txwmSwaKNqt0Z-KQODCwsPSfGaGavqICSK.jpg?quality=96&as=32x31,48x47,72x71,108x106,160x157,240x236,360x354,480x472,540x531,640x629,720x708,786x773&from=bu&cs=786x0",
+        "https://sun9-85.vkuserphoto.ru/s/v1/ig2/cDUzH5nJ9VT7nNqs2QQE7h0lz0O2rY3YY98WhnNvphjaWcKdRVnjubDJHXQRqeZjvm_Eg3BhX1xn9m7Hs014E0lh.jpg?quality=96&as=32x32,48x49,72x73,108x109,160x162,240x243,360x365,480x486,540x547,640x648,720x729,774x784&from=bu&cs=774x0",
+        "https://sun9-66.vkuserphoto.ru/s/v1/ig2/yLDi-9UwPf-aivwrEa6SMAP157SZSO5KnX_aoIdvAh-B0_gTOsmU8jghA-u_3SxW8c2E3hF8lQN0aolW5UyjLxeC.jpg?quality=96&as=32x32,48x49,72x73,108x109,160x162,240x243,360x364,480x486,540x546,640x647,720x728,771x780&from=bu&cs=771x0",
+        "https://sun9-64.vkuserphoto.ru/s/v1/ig2/PigoEZzDV3eufyhnEtbfrNVz8le5ItcqhNn2Nh2juRK-wJp0VH4u1D9BoCQQ2ZgI2r0rGhKVYYzoxHN6-ZExPa9oElqa8Q.jpg?quality=96&as=32x32,48x49,72x73,108x110,160x162,240x243,360x365,480x487,540x548,640x649,720x730,771x782&from=bu&cs=771x0",
+        "https://sun9-62.vkuserphoto.ru/s/v1/ig2/UQd8YqpYzy4q1fSdCjOQ6KLOJcdSWz4GcVBJtmX6P5NuSeW_326SpB_iGkvNKS5CwOX2ouWDjGLw6S1QhiFwNs4L.jpg?quality=96&as=32x31,48x47,72x71,108x106,160x157,240x235,360x353,480x471,540x530,640x628,720x706,789x774&from=bu&cs=789x0",
+        "https://sun9-70.vkuserphoto.ru/s/v1/ig2/5FINe-66_aQ1XPOV2n-Z_S7oKuuf8aqL4dJ2tNfty4c6EUGZdyC_lrwFFbISZmrL3_5kRVm4oWPsQpjo8HExWL80.jpg?quality=96&as=32x32,48x48,72x72,108x108,160x159,240x239,360x359,480x478,540x538,640x638,720x717,790x787&from=bu&cs=790x0",
+        "https://sun9-61.vkuserphoto.ru/s/v1/ig2/_nql0_9ZQzfIYgg7KEQvIBkj_WECg7B-Fi-SrY2h7KpJAw3aU0OA1r65uEua17Aumo9IpaSpr9XkNnQ2zJmlsViw1Buysw.jpg?quality=96&as=32x32,48x48,72x72,108x108,160x160,240x240,360x360,480x479,540x539,640x639,720x719,782x781&from=bu&cs=782x0"
       ],
-      "added_at": "2026-12-09T08:53:36.506910+00:00"
+      "added_at": "2026-12-09T09:00:48.535183+00:00"
     },
     {
-      "id": "vk_prikol_sms_smex_394636",
-      "source_id": "vk_prikol_sms_smex",
-      "type": "image",
-      "content": "",
-      "rating": 9,
-      "original_url": "https://vk.com/wall-83492255_394636",
-      "images": [
-        "https://sun9-38.vkuserphoto.ru/s/v1/ig2/Cei9hdMezvWYNlLVuobA4BxBt8IYcHRA7-OPi4vhplNhGrZWyTtplJ2RVbbtfhrZu0xuyZqZ1EZ7MoIkklgAEdCJNeC_rg.jpg?quality=96&as=32x32,48x47,72x71,108x106,160x158,240x237,360x355,480x473,540x532,640x631,720x710,1080x1065&from=bu&cs=1080x0"
-      ],
-      "added_at": "2026-12-09T08:53:36.506910+00:00"
-    },
-    {
-      "id": "tg_ithumor_16239",
-      "source_id": "tg_ithumor",
-      "content": "",
-      "rating": 3040,
-      "images": [
-        "https://quotes-api.rustasmand.workers.dev/images/tg_ithumor_16239.jpg"
-      ],
-      "original_url": "https://t.me/ithumor/16239",
-      "added_at": "2026-12-09T08:53:36.506910+00:00",
-      "type": "image"
-    },
-    {
-      "id": "vk_smeh_u_rechki_160291",
-      "source_id": "vk_smeh_u_rechki",
-      "type": "mixed",
-      "content": "#Смехуречки #Приколы #Смех #Юмор #Ржака",
-      "rating": 9,
-      "original_url": "https://vk.com/wall-146746714_160291",
-      "images": [
-        "https://sun9-4.vkuserphoto.ru/s/v1/ig2/9E5jrQcvyMTFF3O5lr2eHqnkRhnW_ZhURcBb37mgfFAi3m4d5cxwL28iMcbJIk_dQ4noGB-bwqqr61o2kcCyXerI2Wg2sQ.jpg?quality=96&as=32x32,48x48,72x71,108x107,160x158,240x238,360x356,480x475,540x535,640x634,720x713,1080x1069,1280x1267,1300x1287&from=bu&cs=1300x0"
-      ],
-      "added_at": "2026-12-09T08:53:36.506910+00:00"
-    },
-    {
-      "id": "bash_470106",
-      "source_id": "bashorg_rf",
-      "type": "text",
-      "content": "Из ЖЖ medumi-ikeda:\n... неизменно вспоминаю, как мой муж однажды, еще до знакомства со мной, бросил курить. Тогда была еще модна вся эта тема с врачами-гипнологами, и его какие-то знакомые подбили сходить к такому эскулапу чисто из любопытства. Любопытство оказалось весьма недешевым -- гипнолог содрал недурные деньги за прием, после чего что-то поспрашивал там успокаивающим голосом и в конце сказал: \"Ну все! Вы больше курить не будете!\" Мой тогда-еще-не-муж пожал плечами -- ерунда какая -- вышел на крыльцо медицинского центра, привычно достал из кармана пачку... и стало ему как-то неудобно, мол, чего это я прямо сейчас закурю, только что такие деньги отдал за сеанс. Хоть попозже, что ли. И больше он не курил.)",
-      "rating": 43,
-      "original_url": "https://башорг.рф/quote/470106",
-      "added_at": "2026-12-09T08:53:36.506910+00:00"
-    },
-    {
-      "id": "tg_ithumor_16222",
-      "source_id": "tg_ithumor",
-      "content": "",
-      "rating": 10262,
-      "images": [
-        "https://quotes-api.rustasmand.workers.dev/images/tg_ithumor_16222.jpg"
-      ],
-      "original_url": "https://t.me/ithumor/16222",
-      "added_at": "2026-12-09T08:53:36.506910+00:00",
-      "type": "image"
-    },
-    {
-      "id": "vk_ygapchik_561668",
+      "id": "vk_ygapchik_561685",
       "source_id": "vk_ygapchik",
       "type": "image",
       "content": "",
-      "rating": 7,
-      "original_url": "https://vk.com/wall-59595086_561668",
+      "rating": 0,
+      "original_url": "https://vk.com/wall-59595086_561685",
       "images": [
-        "https://sun9-84.vkuserphoto.ru/s/v1/ig2/EphcD8aKBcKWFMcJkx4A4-OVKx4vRE0dxfXe0BBaFfrdQs9wMHEVBdbJq4ic4ksGRyqiPqLcV29ygNSS9YQKMJbz.jpg?quality=95&crop=0,0,516,546&as=32x34,48x51,72x76,108x114,160x169,240x254,360x381,480x508,516x546&from=bu&cs=516x0"
+        "https://sun9-9.vkuserphoto.ru/s/v1/ig2/Q7eOlvIV22V8TLzblXnVFT5JdswKC2a-aVXEyhUg8IQdhtVUmdX5Rwlby3TUREXXaJQgdZDYWFzYaPVCNtwss9wwFcZ4eg.jpg?quality=95&crop=0,0,808,1176&as=32x47,48x70,72x105,108x157,160x233,240x349,360x524,480x699,540x786,640x931,720x1048,808x1176&from=bu&cs=808x0"
       ],
-      "added_at": "2026-12-09T08:53:36.506910+00:00"
+      "added_at": "2026-12-09T09:00:48.535183+00:00"
     }
   ]
 }
