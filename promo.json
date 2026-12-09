@@ -1,0 +1,39 @@
+{
+  "updated_at": "2026-12-09T06:59:10.044544+00:00",
+  "enabled": true,
+  "first_position": 7,
+  "repeat_every": 25,
+  "donations": [
+    {
+      "id": "cloudtips",
+      "title": "CloudTips",
+      "subtitle": "Чаевые экипажу по СБП и картой",
+      "url": "https://cloudtips.ru"
+    },
+    {
+      "id": "yoomoney",
+      "title": "ЮMoney",
+      "subtitle": "Перевод на топливо для Бройлера-747",
+      "url": "https://yoomoney.ru"
+    }
+  ],
+  "items": [
+    {
+      "id": "promo_crew_fuel_1",
+      "badge": "ПОДДЕРЖКА БОРТА",
+      "title": "Бортовой журнал • Бройлер-747",
+      "content": "Уважаемые пассажиры! Топливо в баках «Бройлера-747» на исходе, а впереди ещё целый эшелон отборного юмора.\n\nЕсли наш борт поднял вам настроение — угостите экипаж чашечкой кофе!",
+      "images": [],
+      "buttons": [
+        {
+          "title": "CloudTips",
+          "url": "https://cloudtips.ru"
+        },
+        {
+          "title": "ЮMoney",
+          "url": "https://yoomoney.ru"
+        }
+      ]
+    }
+  ]
+}
