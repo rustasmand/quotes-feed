@@ -1,18 +1,18 @@
 {
-  "updated_at": "2026-12-11T20:29:47.227073+00:00",
+  "updated_at": "2026-12-11T21:58:14.971469+00:00",
   "enabled": true,
   "first_position": 7,
-  "repeat_every": 25,
+  "repeat_every": 12,
   "donation_links": [
     {
       "id": "cloudtips",
       "title": "CloudTips",
-      "url": "https://cloudtips.ru"
+      "url": "https://pay.cloudtips.ru/p/5cc91932"
     },
     {
       "id": "yoomoney",
       "title": "ЮMoney",
-      "url": "https://yoomoney.ru"
+      "url": "https://yoomoney.ru/fundraise/1M41CUCV6F8.261211"
     }
   ],
   "donation_templates": [
