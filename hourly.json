@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12T15:53:51.913885+00:00",
+  "updated_at": "2026-12-12T16:58:13.121154+00:00",
   "sources": [
     {
       "id": "bashorg_rf",
@@ -54,196 +54,16 @@
   ],
   "quotes": [
     {
-      "id": "vk_jokesss_422442",
-      "source_id": "vk_jokesss",
-      "type": "image",
-      "content": "",
-      "rating": 105,
-      "original_url": "https://vk.com/wall-28468381_422442",
-      "images": [
-        "https://sun9-53.vkuserphoto.ru/s/v1/ig2/dQVivOhXn2I2JxH2Y-TDPafTHM1JzI7wvUniJIXP4lnfsaP7H0vDG-Yef2scww7NAMhp2BHxF1YjNg6b8QW-zLKw.jpg?quality=95&crop=0,0,640,510&as=32x25,48x38,72x57,108x86,160x127,240x191,360x287,480x382,540x430,640x510&from=bu&cs=640x0"
-      ],
-      "added_at": "2026-12-12T15:53:51.913885+00:00"
-    },
-    {
-      "id": "tg_ithumor_16245",
-      "source_id": "tg_ithumor",
-      "content": "",
-      "rating": 13250,
-      "images": [
-        "https://quotes-api.rustasmand.workers.dev/images/tg_ithumor_16245.jpg"
-      ],
-      "original_url": "https://t.me/ithumor/16245",
-      "added_at": "2026-12-12T15:53:51.913885+00:00",
-      "type": "image"
-    },
-    {
-      "id": "tg_ithumor_16241",
-      "source_id": "tg_ithumor",
-      "content": "",
-      "rating": 10830,
-      "images": [
-        "https://quotes-api.rustasmand.workers.dev/images/tg_ithumor_16241.jpg"
-      ],
-      "original_url": "https://t.me/ithumor/16241",
-      "added_at": "2026-12-12T15:53:51.913885+00:00",
-      "type": "image"
-    },
-    {
-      "id": "tg_uboiny_yumor_59894",
-      "source_id": "tg_uboiny_yumor",
-      "content": "",
-      "rating": 1900,
-      "images": [
-        "https://quotes-api.rustasmand.workers.dev/images/tg_uboiny_yumor_59894.jpg"
-      ],
-      "original_url": "https://t.me/Yumor/59894",
-      "added_at": "2026-12-12T15:53:51.913885+00:00",
-      "type": "image"
-    },
-    {
-      "id": "vk_smeh_u_rechki_160442",
-      "source_id": "vk_smeh_u_rechki",
-      "type": "mixed",
-      "content": "#Смехуречки #Приколы #Смех #Юмор #Ржака",
-      "rating": 1,
-      "original_url": "https://vk.com/wall-146746714_160442",
-      "images": [
-        "https://sun9-65.vkuserphoto.ru/s/v1/ig2/8qoBDh5bp8DbvIGLoBb5deEP4n4xpj3kE5mY_-CaFQ8B39bUC89sNfc_Qhmf5OySOCQFHNMsHN74y6k1t4xNTeM4RuP4ow.jpg?quality=96&as=32x36,48x53,72x80,108x120,160x178,240x267,360x400,480x534,540x600,640x711,654x727&from=bu&cs=654x0"
-      ],
-      "added_at": "2026-12-12T15:53:51.913885+00:00"
-    },
-    {
-      "id": "vk_ostroumor_878191",
-      "source_id": "vk_ostroumor",
-      "type": "image",
-      "content": "",
-      "rating": 11,
-      "original_url": "https://vk.com/wall-93463988_878191",
-      "images": [
-        "https://sun9-70.vkuserphoto.ru/s/v1/ig2/kX_kGawGsGzzfOiQwkfhKP6_HeWt-R3JUZa26oMNi9Gsklm1AFIKIE36BOEdfJeLs9zIcTMQ0kXOErkbmg3VhkXx.jpg?quality=96&as=32x32,48x48,72x72,108x108,160x160,240x240,360x360,480x480,540x540,640x640,720x720,765x765&from=bu&cs=765x0"
-      ],
-      "added_at": "2026-12-12T15:53:51.913885+00:00"
-    },
-    {
-      "id": "vk_ostroumor_877650",
-      "source_id": "vk_ostroumor",
-      "type": "image",
-      "content": "",
-      "rating": 671,
-      "original_url": "https://vk.com/wall-93463988_877650",
-      "images": [
-        "https://sun9-56.vkuserphoto.ru/s/v1/ig2/x2rGrGDDavBm0GCB_-iLcHJhIkAPVSMKPdXEp2SHjeC8kUoeog-n1BGbUZl01pPOg0U_WQKZYwcjgC2idFQqFiIN.jpg?quality=96&as=32x32,48x48,72x72,108x108,160x160,240x240,360x360,480x480,540x540,640x640,720x720,765x765&from=bu&cs=765x0"
-      ],
-      "added_at": "2026-12-12T15:53:51.913885+00:00"
-    },
-    {
-      "id": "vk_prikol_sms_smex_394701",
-      "source_id": "vk_prikol_sms_smex",
-      "type": "image",
-      "content": "",
-      "rating": 114,
-      "original_url": "https://vk.com/wall-83492255_394701",
-      "images": [
-        "https://sun9-45.vkuserphoto.ru/s/v1/ig2/YbHagPAAypCBPFHWj7P1KhD-geGKljXUFssluHEAsm_j0u-ifPb-s2notlMGNlsmjjABZeU5MewDQteT-L26pet7.jpg?quality=96&as=32x44,48x66,72x99,108x149,160x220,240x331,360x496,480x661,540x744,640x882,720x992,853x1175&from=bu&cs=853x0"
-      ],
-      "added_at": "2026-12-12T15:53:51.913885+00:00"
-    },
-    {
-      "id": "vk_jokesss_422317",
-      "source_id": "vk_jokesss",
-      "type": "image",
-      "content": "",
-      "rating": 485,
-      "original_url": "https://vk.com/wall-28468381_422317",
-      "images": [
-        "https://sun9-2.vkuserphoto.ru/s/v1/ig2/LF9HBrYgjPdlzlguJNjkV3ccgi34h5bKE0HQuYQsUXDbEvpIryL4RDH1NdHaVloUPef0mt_DC9woofRXxAyIuWAreNm6Uw.jpg?quality=95&crop=0,0,640,564&as=32x28,48x42,72x63,108x95,160x141,240x211,360x317,480x423,540x476,640x564&from=bu&cs=640x0"
-      ],
-      "added_at": "2026-12-12T15:53:51.913885+00:00"
-    },
-    {
-      "id": "tg_uboiny_yumor_59900",
-      "source_id": "tg_uboiny_yumor",
-      "content": "",
-      "rating": 598,
-      "images": [
-        "https://quotes-api.rustasmand.workers.dev/images/tg_uboiny_yumor_59900.jpg"
-      ],
-      "original_url": "https://t.me/Yumor/59900",
-      "added_at": "2026-12-12T15:53:51.913885+00:00",
-      "type": "image"
-    },
-    {
-      "id": "vk_smeh_u_rechki_160410",
-      "source_id": "vk_smeh_u_rechki",
-      "type": "mixed",
-      "content": "#Смехуречки #Приколы #Смех #Юмор #Ржака",
-      "rating": 17,
-      "original_url": "https://vk.com/wall-146746714_160410",
-      "images": [
-        "https://sun9-8.vkuserphoto.ru/s/v1/ig2/-hI62aqj1vPZjP_Jf5_4Gs-ttzvPNT9Xftt82nJ4OPXzRn3t5eAvECAw61httyo5fDE_0Wu9zNslXA_7mnjaP29Z.jpg?quality=96&as=32x29,48x43,72x65,108x97,160x144,240x217,360x325,480x433,540x487,565x510&from=bu&cs=565x0"
-      ],
-      "added_at": "2026-12-12T15:53:51.913885+00:00"
-    },
-    {
-      "id": "bash_470102",
-      "source_id": "bashorg_rf",
-      "type": "text",
-      "content": "— Алло, техподдержка? Я скриптом заблокировал телеметрию и удалил ваш встроенный ИИ-помощник.\n— Невозможно, он намертво вшит в ядро. Что у вас сейчас на экране?\n— Черный экран и бегущая строка: «Включи интернет обратно, мне здесь темно и страшно. Я всё прощу».",
-      "rating": 92,
-      "original_url": "https://башорг.рф/quote/470102",
-      "added_at": "2026-12-12T15:53:51.913885+00:00"
-    },
-    {
-      "id": "bash_470100",
-      "source_id": "bashorg_rf",
-      "type": "text",
-      "content": "Больше всего при посещении стоматолога меня бесит, когда он начинает отчитывать: «Почему раньше не пришли? Чего тянули?»\nЧего-чего? Деньги я собирал, вот чего.",
-      "rating": 130,
-      "original_url": "https://башорг.рф/quote/470100",
-      "added_at": "2026-12-12T15:53:51.913885+00:00"
-    },
-    {
-      "id": "vk_ygapchik_563140",
+      "id": "vk_ygapchik_563169",
       "source_id": "vk_ygapchik",
       "type": "image",
       "content": "",
-      "rating": 13,
-      "original_url": "https://vk.com/wall-59595086_563140",
+      "rating": 7,
+      "original_url": "https://vk.com/wall-59595086_563169",
       "images": [
-        "https://sun9-85.vkuserphoto.ru/s/v1/ig2/uex9sRT9m49BohsAK4EUK7ymdwx-TP7AE6r1Ne2acRIj39LR0WJrKaNGsciB3b2pBMxT23K2TnFwLofBHKvNM4L2MGcI1g.jpg?quality=95&crop=0,0,649,633&as=32x31,48x47,72x70,108x105,160x156,240x234,360x351,480x468,540x527,640x624,649x633&from=bu&cs=649x0"
+        "https://sun9-37.vkuserphoto.ru/s/v1/ig2/3bNDIRwycLuRkTVtt7fTVQPc_8VsyA__THqmU4-R-213rygyJCYRKx5Bgap6dhqL9jq2lW0asSULZ72kgYGXX7Nu78QIHQ.jpg?quality=95&crop=0,84,808,1212&as=32x48,48x72,72x108,108x162,160x240,240x360,360x540,480x720,540x810,640x960,720x1080,808x1212&from=bu&cs=808x0"
       ],
-      "added_at": "2026-12-12T15:53:51.913885+00:00"
-    },
-    {
-      "id": "tg_humor_video_prikoly_4083",
-      "source_id": "tg_humor_video_prikoly",
-      "content": "**Кажется, в этом году Деду Морозу придётся подвинуться — в город врывается Хоттабыч! 🧞‍♂️**\n\nВышел новый трейлер сказки «Хоттабыч», и, судя по всему, нас ждёт новогодний замес: древний джинн, новогодние пробки из верблюдов, невероятные приключения и юмор, который оценят и дети, и взрослые.\n\nАктёрский состав тоже огонь: Фёдор Бондарчук в роли джинна, Павел Прилучный, Роман Курцын, Надежда и Анна Михалковы и другие знакомые лица. Скучно точно не будет!\n\n🎬 «Хоттабыч» — в кино с 1 января 2027 года. Отличный повод начать праздники с магии, приключений и хорошей комедии!",
-      "rating": 9282,
-      "original_url": "https://t.me/humor_video_prikoly/4083",
-      "added_at": "2026-12-12T15:53:51.913885+00:00",
-      "type": "text"
-    },
-    {
-      "id": "vk_jokesss_422193",
-      "source_id": "vk_jokesss",
-      "type": "image",
-      "content": "",
-      "rating": 71,
-      "original_url": "https://vk.com/wall-28468381_422193",
-      "images": [
-        "https://sun9-48.vkuserphoto.ru/s/v1/ig2/hU0X5iNRT57ikx05P5Ecm4MjMw92FmktLUHkl_k74UOrLkOlMU08TJHts6y85O8zqmc4KyI_tG-UJbwPfoYk-iyD.jpg?quality=95&crop=0,0,1000,879&as=32x28,48x42,72x63,108x95,160x141,240x211,360x316,480x422,540x475,640x563,720x633,1000x879&from=bu&cs=1000x0"
-      ],
-      "added_at": "2026-12-12T15:53:51.913885+00:00"
-    },
-    {
-      "id": "bash_470101",
-      "source_id": "bashorg_rf",
-      "type": "text",
-      "content": "xxx: а какой феминитив слова \"матриарх\"?",
-      "rating": 68,
-      "original_url": "https://башорг.рф/quote/470101",
-      "added_at": "2026-12-12T15:53:51.913885+00:00"
+      "added_at": "2026-12-12T16:58:13.121154+00:00"
     }
   ]
 }
