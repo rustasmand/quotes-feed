@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12T11:59:01.200571+00:00",
+  "updated_at": "2026-12-12T13:02:04.939986+00:00",
   "sources": [
     {
       "id": "bashorg_rf",
@@ -54,175 +54,40 @@
   ],
   "quotes": [
     {
-      "id": "tg_ithumor_16234",
-      "source_id": "tg_ithumor",
-      "content": "",
-      "rating": 11014,
-      "images": [
-        "https://quotes-api.rustasmand.workers.dev/images/tg_ithumor_16234.jpg"
-      ],
-      "original_url": "https://t.me/ithumor/16234",
-      "added_at": "2026-12-12T11:59:01.200571+00:00",
-      "type": "image"
-    },
-    {
-      "id": "bash_470106",
-      "source_id": "bashorg_rf",
-      "type": "text",
-      "content": "Из ЖЖ medumi-ikeda:\n... неизменно вспоминаю, как мой муж однажды, еще до знакомства со мной, бросил курить. Тогда была еще модна вся эта тема с врачами-гипнологами, и его какие-то знакомые подбили сходить к такому эскулапу чисто из любопытства. Любопытство оказалось весьма недешевым -- гипнолог содрал недурные деньги за прием, после чего что-то поспрашивал там успокаивающим голосом и в конце сказал: \"Ну все! Вы больше курить не будете!\" Мой тогда-еще-не-муж пожал плечами -- ерунда какая -- вышел на крыльцо медицинского центра, привычно достал из кармана пачку... и стало ему как-то неудобно, мол, чего это я прямо сейчас закурю, только что такие деньги отдал за сеанс. Хоть попозже, что ли. И больше он не курил.)",
-      "rating": 87,
-      "original_url": "https://башорг.рф/quote/470106",
-      "added_at": "2026-12-12T11:59:01.200571+00:00"
-    },
-    {
-      "id": "vk_ostroumor_878043",
-      "source_id": "vk_ostroumor",
-      "type": "image",
-      "content": "",
-      "rating": 21,
-      "original_url": "https://vk.com/wall-93463988_878043",
-      "images": [
-        "https://sun9-66.vkuserphoto.ru/s/v1/ig2/yiFo9yKzU8_xODNLyXnTtGR0_GG-WxUOm0XElo8SJIuRc6gxeQ1C4K5o0XKC4YTS82yPLcWxPUGGYc-LtkQUrCNAZNAAcQ.jpg?quality=96&as=32x32,48x48,72x72,108x108,160x160,240x240,360x360,480x480,540x540,640x640,720x720,765x765&from=bu&cs=765x0"
-      ],
-      "added_at": "2026-12-12T11:59:01.200571+00:00"
-    },
-    {
-      "id": "vk_ygapchik_563052",
-      "source_id": "vk_ygapchik",
-      "type": "image",
-      "content": "",
-      "rating": 9,
-      "original_url": "https://vk.com/wall-59595086_563052",
-      "images": [
-        "https://sun9-56.vkuserphoto.ru/s/v1/ig2/Q3qlgn6j-WYlzmSwi_p0HdPdYJGhUEIU8o5L5IOh8dwnojbynPdhqZJBteuU5kwZHv8AL8f8Rmu7Js78WZzIdefAw0HILg.jpg?quality=95&crop=25,0,1013,570&as=32x18,48x27,72x41,108x61,160x90,240x135,360x203,480x270,540x304,640x360,720x405,1013x570&from=bu&cs=1013x0"
-      ],
-      "added_at": "2026-12-12T11:59:01.200571+00:00"
-    },
-    {
-      "id": "vk_smeh_u_rechki_160436",
+      "id": "vk_smeh_u_rechki_160438",
       "source_id": "vk_smeh_u_rechki",
       "type": "mixed",
       "content": "#Смехуречки #Приколы #Смех #Юмор #Ржака",
       "rating": 0,
-      "original_url": "https://vk.com/wall-146746714_160436",
+      "original_url": "https://vk.com/wall-146746714_160438",
       "images": [
-        "https://sun9-66.vkuserphoto.ru/s/v1/ig2/s2KjG3vhScG5Msm-uthh-gmatKE9apzH1QJF2K8HWJ3gn2HG07sC1PPtgaUTzNJ1dCGSAG1Gwsu6h6vWWFtCjlkYpgLKSw.jpg?quality=96&as=32x43,48x64,72x97,108x145,160x215,240x322,360x483,480x644,540x725,640x859,720x966,1080x1449,1100x1476&from=bu&cs=1100x0"
+        "https://sun9-65.vkuserphoto.ru/s/v1/ig2/OgWtyNxdCtFstZIMqfZU-SqGE8-Y92XNcGbHN_4OiWgYkC_SZaW-GVQYbA7ePHeTkCF6Egzqhi33MdS1g5mZex8uaYUuBA.jpg?quality=96&as=32x42,48x63,72x94,108x141,160x209,240x313,360x470,480x626,506x660&from=bu&cs=506x0"
       ],
-      "added_at": "2026-12-12T11:59:01.200571+00:00"
+      "added_at": "2026-12-12T13:02:04.939986+00:00"
     },
     {
-      "id": "bash_470104",
-      "source_id": "bashorg_rf",
-      "type": "text",
-      "content": "xxx> А, ну и нас новый кондиционер\nyyy> ...ты же сказала что до зп потерпишь))\nxxx> Просто вчера Дима по магазинам ходил, а я в запаре на работке\nxxx> Вспомнила, что закончился кондиционер для белья\nxxx> Ну и написала ему \"купи кондиционер\"...",
-      "rating": 91,
-      "original_url": "https://башорг.рф/quote/470104",
-      "added_at": "2026-12-12T11:59:01.200571+00:00"
-    },
-    {
-      "id": "bash_470105",
-      "source_id": "bashorg_rf",
-      "type": "text",
-      "content": "Нашел в архивах цитату за 2013 год.\nxxx: бритва - на зарядке, щетка - на зарядке, телефон - на зарядке.\nxxx: собираясь заняться уборкой, подхожу к пылесосу и вижу, что он не подключен к сети, думаю - бляяя... забыл пылесос зарядить!\nПривет из 2026)",
-      "rating": 75,
-      "original_url": "https://башорг.рф/quote/470105",
-      "added_at": "2026-12-12T11:59:01.200571+00:00"
-    },
-    {
-      "id": "tg_ithumor_16239",
-      "source_id": "tg_ithumor",
-      "content": "",
-      "rating": 10338,
-      "images": [
-        "https://quotes-api.rustasmand.workers.dev/images/tg_ithumor_16239.jpg"
-      ],
-      "original_url": "https://t.me/ithumor/16239",
-      "added_at": "2026-12-12T11:59:01.200571+00:00",
-      "type": "image"
-    },
-    {
-      "id": "vk_prikol_sms_smex_394685",
-      "source_id": "vk_prikol_sms_smex",
+      "id": "vk_ygapchik_563088",
+      "source_id": "vk_ygapchik",
       "type": "image",
       "content": "",
-      "rating": 25,
-      "original_url": "https://vk.com/wall-83492255_394685",
+      "rating": 8,
+      "original_url": "https://vk.com/wall-59595086_563088",
       "images": [
-        "https://sun9-7.vkuserphoto.ru/s/v1/ig2/DifBExto9DdVqINlMgnfsAEBQrohVu6agk6a9QCw7v-t64ktt0yAUj6iPVTJ_aBENB2aodqLxGBfAm9jcIaWRGAN.jpg?quality=96&as=32x43,48x64,72x96,108x144,160x213,240x320,360x480,480x640,540x720,640x854,720x960,1075x1434&from=bu&cs=1075x0"
+        "https://sun9-9.vkuserphoto.ru/s/v1/ig2/S3kD1peLWcEVc0BCvCxu04xLJzKIsOTwncxoo3BKVqr5ITwvmfI-GEmEYQ-D_Av3bX_99BGMmIJPLB_pwvWq3WqwMde6aA.jpg?quality=95&crop=0,0,808,1091&as=32x43,48x65,72x97,108x146,160x216,240x324,360x486,480x648,540x729,640x864,720x972,808x1091&from=bu&cs=808x0"
       ],
-      "added_at": "2026-12-12T11:59:01.200571+00:00"
+      "added_at": "2026-12-12T13:02:04.939986+00:00"
     },
     {
-      "id": "vk_smeh_u_rechki_160405",
-      "source_id": "vk_smeh_u_rechki",
-      "type": "mixed",
-      "content": "#Смехуречки #Приколы #Смех #Юмор #Ржака",
-      "rating": 35,
-      "original_url": "https://vk.com/wall-146746714_160405",
-      "images": [
-        "https://sun9-37.vkuserphoto.ru/s/v1/ig2/KJtwOhNjGUI5yUHvfaA_52wGcOfSoYDSoxpo-7dv66-FOaVxCwQYRbL0BQWd8AG2lVJ1hAh0ltLAqc5nn00ih1fL.jpg?quality=96&as=32x27,48x41,72x62,108x93,160x137,240x206,360x308,480x411,540x463,640x548,720x617,1027x880&from=bu&cs=1027x0"
-      ],
-      "added_at": "2026-12-12T11:59:01.200571+00:00"
-    },
-    {
-      "id": "vk_jokesss_422441",
-      "source_id": "vk_jokesss",
+      "id": "vk_ygapchik_563104",
+      "source_id": "vk_ygapchik",
       "type": "image",
       "content": "",
-      "rating": 78,
-      "original_url": "https://vk.com/wall-28468381_422441",
+      "rating": 0,
+      "original_url": "https://vk.com/wall-59595086_563104",
       "images": [
-        "https://sun9-56.vkuserphoto.ru/s/v1/ig2/NmZRcxg0LEfPZqKi7f_l2FPS4d7pDJNQjCSv0kZvAzLGIVYffzB0jwIZuS9Usd0xexCh4wUc4jlfKU4BZ6lRyWJpkwv8LQ.jpg?quality=95&crop=10,0,1024,1280&as=32x40,48x60,72x90,108x135,160x200,240x300,360x450,480x600,540x675,640x800,720x900,1024x1280&from=bu&cs=1024x0"
+        "https://sun9-48.vkuserphoto.ru/s/v1/ig2/pJgJgVz_plpDDqVK3KXeoG5VAu7nhejxVFapLSLQs8Aq_hunMQnVcRAbR1T4sB70huNoqUl3ve1jUry9AGJA92LNgq2jkQ.jpg?quality=95&crop=0,0,1193,1552&as=32x42,48x62,72x94,108x140,160x208,240x312,360x468,480x624,540x702,640x833,720x937,1080x1405,1193x1552&from=bu&cs=1193x0"
       ],
-      "added_at": "2026-12-12T11:59:01.200571+00:00"
-    },
-    {
-      "id": "vk_ostroumor_877549",
-      "source_id": "vk_ostroumor",
-      "type": "image",
-      "content": "",
-      "rating": 182,
-      "original_url": "https://vk.com/wall-93463988_877549",
-      "images": [
-        "https://sun9-71.vkuserphoto.ru/s/v1/ig2/NieJY4to1cFobq0mUzAA5tI8Q_vmYLc8vuTXAgdhdwvyJB5nac2N10r50dafayd3saHofzXYUuJwiSjA3e4S7gZMzV6uqA.jpg?quality=96&as=32x32,48x48,72x72,108x108,160x160,240x240,360x360,480x480,540x540,640x640,720x720,765x765&from=bu&cs=765x0"
-      ],
-      "added_at": "2026-12-12T11:59:01.200571+00:00"
-    },
-    {
-      "id": "tg_ithumor_16244",
-      "source_id": "tg_ithumor",
-      "content": "",
-      "rating": 11281,
-      "images": [
-        "https://quotes-api.rustasmand.workers.dev/images/tg_ithumor_16244.jpg"
-      ],
-      "original_url": "https://t.me/ithumor/16244",
-      "added_at": "2026-12-12T11:59:01.200571+00:00",
-      "type": "image"
-    },
-    {
-      "id": "vk_prikol_sms_smex_394698",
-      "source_id": "vk_prikol_sms_smex",
-      "type": "image",
-      "content": "",
-      "rating": 28,
-      "original_url": "https://vk.com/wall-83492255_394698",
-      "images": [
-        "https://sun9-56.vkuserphoto.ru/s/v1/ig2/q9DquunBU3qZ9LSxRfaxNWkEYBtu61J-csPqEY8fLVWcum7Hky3epCklqeygRQWQBDlbr1HwqIP5zuaesuyQN9yo.jpg?quality=96&as=32x32,48x48,72x72,108x108,160x160,240x240,360x360,480x480,540x540,640x640,700x700&from=bu&cs=700x0"
-      ],
-      "added_at": "2026-12-12T11:59:01.200571+00:00"
-    },
-    {
-      "id": "tg_ithumor_16227",
-      "source_id": "tg_ithumor",
-      "content": "",
-      "rating": 12036,
-      "images": [
-        "https://quotes-api.rustasmand.workers.dev/images/tg_ithumor_16227.jpg"
-      ],
-      "original_url": "https://t.me/ithumor/16227",
-      "added_at": "2026-12-12T11:59:01.200571+00:00",
-      "type": "image"
+      "added_at": "2026-12-12T13:02:04.939986+00:00"
     }
   ]
 }
