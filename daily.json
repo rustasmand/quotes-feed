@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14T01:10:11.296042+00:00",
+  "updated_at": "2026-12-14T03:29:19.752780+00:00",
   "sources": [
     {
       "id": "bashorg_rf",
@@ -54,11 +54,107 @@
   ],
   "quotes": [
     {
+      "id": "vk_prikol_sms_smex_394741",
+      "source_id": "vk_prikol_sms_smex",
+      "type": "image",
+      "content": "",
+      "rating": 7,
+      "original_url": "https://vk.com/wall-83492255_394741",
+      "images": [
+        "https://sun9-62.vkuserphoto.ru/s/v1/ig2/KkUK-9eWGvMw9bYNk1IfIccxqTOSprngXdZ4CzKLJFFjQuf08cwGRN_dtTl4jxaf9lgVjvdZDNn5VIZtIWDEcbLUUm7yXQ.jpg?quality=96&as=32x24,48x37,72x55,108x82,160x122,240x183,360x275,480x366,540x412,640x488,720x549,1080x824&from=bu&cs=1080x0"
+      ],
+      "added_at": "2026-12-14T03:29:19.752780+00:00"
+    },
+    {
+      "id": "vk_prikol_sms_smex_394724",
+      "source_id": "vk_prikol_sms_smex",
+      "type": "image",
+      "content": "",
+      "rating": 12,
+      "original_url": "https://vk.com/wall-83492255_394724",
+      "images": [
+        "https://sun9-82.vkuserphoto.ru/s/v1/ig2/BVsuNPUeprR5D-0xTY29pfBEKWt-_iLBQQ6lqp6k_kHAYMp2X3KjkuFh9W2YHP4pgvs2q6OmBdJGqltj810APE69.jpg?quality=96&as=32x32,48x48,72x72,108x108,160x160,240x240,360x360,480x480,540x540,640x640,720x720,1080x1080,1243x1243&from=bu&cs=1243x0"
+      ],
+      "added_at": "2026-12-14T03:29:19.752780+00:00"
+    },
+    {
+      "id": "vk_ostroumor_877824",
+      "source_id": "vk_ostroumor",
+      "type": "mixed",
+      "content": "Глава Гурьевского округа Кузбасса Станислав Черданцев выдал землякам демографическое задание: к 2035 году по пять детей в семье, а не выполнившим план — выселение. В личной демографической ведомости 43-летнего чиновника на этот момент числятся двое детей: дочь 12 лет и сын 16 лет, так что до норматива осталось добрать троих. Первый брак Черданцева распался в 2022 году, после развода он вскоре снова женился, но второй брак продержался всего год.\n\nОбе бывшие супруги чиновника рассказали, что в разговорах с ними он желания стать отцом пятерых детей не выражал. При этом он заявлял, что ещё в 2024 году запретил местным жителям разводиться, и предлагал возродить 17 исчезнувших деревень со строительством жилья для многодетных семей. Архитектура демографического плана собирается из пяти детей по норме, 17 деревень под застройку и дороги из округа для невписавшихся в рождаемость.",
+      "rating": 100,
+      "original_url": "https://vk.com/wall-93463988_877824",
+      "images": [
+        "https://sun9-61.vkuserphoto.ru/s/v1/ig2/nvXoRUS5Y9oFMWmgAVmUAsqI8089C21KxP_N-hPCURT7o4tA2KpFig2USyREaXjuyRSgf5nPaK_rmf8wkJT0jGX1mBlrzw.jpg?quality=96&as=32x27,48x41,72x61,108x92,160x136,240x204,360x306,480x408,540x459,640x544,720x612,1080x919,1280x1089,1440x1225,1600x1361&from=bu&cs=1600x0"
+      ],
+      "added_at": "2026-12-14T03:29:19.752780+00:00"
+    },
+    {
+      "id": "vk_jokesss_422508",
+      "source_id": "vk_jokesss",
+      "type": "image",
+      "content": "",
+      "rating": 8,
+      "original_url": "https://vk.com/wall-28468381_422508",
+      "images": [
+        "https://sun9-62.vkuserphoto.ru/s/v1/ig2/Wr7M0bIIxqyIgfNVGWnEWtYaEfR6vuKM0At9jnyDNCzH6Es_f6pcDyhEkK0xoMOFZnLQcjfg7LAx-Py87dVqd_HQIlsUCQ.jpg?quality=95&crop=0,0,1280,1084&as=32x27,48x41,72x61,108x91,160x135,240x203,360x305,480x406,540x457,640x542,720x610,1080x915,1280x1084&from=bu&cs=1280x0"
+      ],
+      "added_at": "2026-12-14T03:29:19.752780+00:00"
+    },
+    {
+      "id": "vk_ygapchik_563745",
+      "source_id": "vk_ygapchik",
+      "type": "image",
+      "content": "",
+      "rating": 8,
+      "original_url": "https://vk.com/wall-59595086_563745",
+      "images": [
+        "https://sun9-8.vkuserphoto.ru/s/v1/ig2/nxOR26PQj-ZchH1xS01jadP-lw_XBBnsz9wIEqh6swWRwbTqj2l_2G_XWfGVOxXOm1ZUAgb5uINHHnpoLC8pfJGoJzRyhA.jpg?quality=95&crop=0,14,807,1211&as=32x48,48x72,72x108,108x162,160x240,240x360,360x540,480x720,540x810,640x960,720x1080,807x1211&from=bu&cs=807x0"
+      ],
+      "added_at": "2026-12-14T03:29:19.752780+00:00"
+    },
+    {
+      "id": "vk_ygapchik_563739",
+      "source_id": "vk_ygapchik",
+      "type": "image",
+      "content": "",
+      "rating": 9,
+      "original_url": "https://vk.com/wall-59595086_563739",
+      "images": [
+        "https://sun9-38.vkuserphoto.ru/s/v1/ig2/QPX7XUx38g_ZON0r9b0zlFn-4-ZKTPHvIY2bodgR3DYGExG2sdiZ4ul4F8dhYyKDn12WNP7W7-2S93FcJ-bzhxxR.jpg?quality=95&crop=0,0,808,1053&as=32x42,48x63,72x94,108x141,160x209,240x313,360x469,480x626,540x704,640x834,720x938,808x1053&from=bu&cs=808x0"
+      ],
+      "added_at": "2026-12-14T03:29:19.752780+00:00"
+    },
+    {
+      "id": "vk_smeh_u_rechki_160494",
+      "source_id": "vk_smeh_u_rechki",
+      "type": "mixed",
+      "content": "#Смехуречки #Приколы #Смех #Юмор #Ржака",
+      "rating": 0,
+      "original_url": "https://vk.com/wall-146746714_160494",
+      "images": [
+        "https://sun9-4.vkuserphoto.ru/s/v1/ig2/di94jDKLakvSVMnXdnbDU-c61XPXa1HNBdXcBNMVCngHRWx43lxDAsrZiB67bHAA857FVHD3gr2UBTaXCHL4eaJ4.jpg?quality=96&as=32x24,48x35,72x53,108x80,160x118,240x178,360x266,480x355,540x399,640x473,720x533,1080x799,1280x947,1287x952&from=bu&cs=1287x0"
+      ],
+      "added_at": "2026-12-14T03:29:19.752780+00:00"
+    },
+    {
+      "id": "vk_smeh_u_rechki_160452",
+      "source_id": "vk_smeh_u_rechki",
+      "type": "mixed",
+      "content": "#Смехуречки #Приколы #Смех #Юмор #Ржака",
+      "rating": 12,
+      "original_url": "https://vk.com/wall-146746714_160452",
+      "images": [
+        "https://sun9-45.vkuserphoto.ru/s/v1/ig2/qTZVGrwNJ2eupS7BuMHjmY3Fw16MGtB7C8S963Ht7TrNZqvDVIsgLsIqLEOxP-hWvV-ofQ7uoQ_ba9aKLYNQnOedFKGPfQ.jpg?quality=96&as=32x30,48x44,72x66,108x100,160x148,240x222,360x332,480x443,540x499,613x566&from=bu&cs=613x0"
+      ],
+      "added_at": "2026-12-14T03:29:19.752780+00:00"
+    },
+    {
       "id": "vk_prikol_sms_smex_394754",
       "source_id": "vk_prikol_sms_smex",
       "type": "image",
       "content": "",
-      "rating": 0,
+      "rating": 3,
       "original_url": "https://vk.com/wall-83492255_394754",
       "images": [
         "https://sun9-16.vkuserphoto.ru/s/v1/ig2/AyS0HtDg9eYShEaiA-TDLYxQdZNeiQH5vXF5KOAqEsl_m_wvc2DgwZw8JfFjs0Ov0zs-XazWQXdn6VLxgNO6qaeyQe815A.jpg?quality=96&as=32x38,48x58,72x86,108x129,160x192,240x288,360x432,480x575,540x647,640x767,720x863,1080x1295,1280x1534,1440x1726,1802x2160&from=bu&cs=1802x0"
@@ -82,7 +178,7 @@
       "source_id": "vk_ostroumor",
       "type": "image",
       "content": "",
-      "rating": 3,
+      "rating": 152,
       "original_url": "https://vk.com/wall-93463988_878631",
       "images": [
         "https://sun9-82.vkuserphoto.ru/s/v1/ig2/6ME8fCtHtJHrzaQexTYEGAPHO8t-DBY3RUfqieNKi8FnABuYxtbhBLcFCT7HCEba6df3LBdGueGrrroWRXqymI68PqR2bw.jpg?quality=96&as=32x32,48x48,72x72,108x108,160x160,240x240,360x360,480x480,540x540,640x640,720x720,765x765&from=bu&cs=765x0"
@@ -94,7 +190,7 @@
       "source_id": "vk_ostroumor",
       "type": "image",
       "content": "",
-      "rating": 186,
+      "rating": 187,
       "original_url": "https://vk.com/wall-93463988_878341",
       "images": [
         "https://sun9-61.vkuserphoto.ru/s/v1/ig2/-FPUjG9ufKUuqpnQQeqXZNo_bKRxV6YcZGafvU27-9cg1RCwGUy-XiwIus5UE8nrjxgPXTO1aNEgO5rkI8Bzo3YH7605Wg.jpg?quality=96&as=32x32,48x48,72x72,108x108,160x160,240x240,360x360,480x480,540x540,640x640,720x720,765x765&from=bu&cs=765x0"
@@ -106,7 +202,7 @@
       "source_id": "vk_ostroumor",
       "type": "mixed",
       "content": "В Кольчугино слепили снежный символ 2027 года — огненную козу\n\nЖители Кольчугино слепили символ 2027 года — красную огненную козу из снега. Положительно этого «снеговика» оценили не все: инфернальная фигура напугала россиян, а фото зловещей демонической козы разлетелись по соцсетям. Многие пользователи считают, что авторы слепили не символ нового года, а оккультный символ.\n\nГлава округа «снеговика» поддержал и рассказал, что от козы у него остались положительные эмоции. Жители этого двора каждый год лепят фигуры из снега — просто на этот раз символ года вышел таким, что лента обсуждала оккультизм, а не новогоднее творчество.",
-      "rating": 74,
+      "rating": 75,
       "original_url": "https://vk.com/wall-93463988_878332",
       "images": [
         "https://sun9-2.vkuserphoto.ru/s/v1/ig2/8ejDSkNuGsLhjb-tLiM1Yp5uVicTmwG_oeHfIQrhQRPz383bHH94FIVva5aATTg3vIeRerImuaIRRNrTK7NTLWdz.jpg?quality=95&crop=0,0,918,604&as=32x21,48x32,72x47,108x71,160x105,240x158,360x237,480x316,540x355,640x421,720x474,918x604&from=bu&cs=918x0"
@@ -130,7 +226,7 @@
       "source_id": "vk_jokesss",
       "type": "image",
       "content": "",
-      "rating": 116,
+      "rating": 123,
       "original_url": "https://vk.com/wall-28468381_422479",
       "images": [
         "https://sun9-87.vkuserphoto.ru/s/v1/ig2/hkqOEkNt8jpmaFJ6wEYaD6x2otk6IpHqoWr2XJZiZRrtR8rL7xyzifDWAm_Tbw0TklMy8BR4nx8l1RKDEzkGOQW05P7uDA.jpg?quality=95&crop=7,0,693,867&as=32x40,48x60,72x90,108x135,160x200,240x300,360x450,480x601,540x676,640x801,693x867&from=bu&cs=693x0"
@@ -142,7 +238,7 @@
       "source_id": "vk_ygapchik",
       "type": "image",
       "content": "",
-      "rating": 1,
+      "rating": 25,
       "original_url": "https://vk.com/wall-59595086_563736",
       "images": [
         "https://sun9-83.vkuserphoto.ru/s/v1/ig2/UPs7ZbL08YZwq7dW1LJ_y6ykDYFZg5MwrohylOTgqP3x-sEOafxp8sq0uaK8rkEHyvMkzsBFBM0MfQyRD0Wg6SMV.jpg?quality=95&crop=0,0,808,1176&as=32x47,48x70,72x105,108x157,160x233,240x349,360x524,480x699,540x786,640x931,720x1048,808x1176&from=bu&cs=808x0"
@@ -154,7 +250,7 @@
       "source_id": "vk_ygapchik",
       "type": "image",
       "content": "",
-      "rating": 3,
+      "rating": 40,
       "original_url": "https://vk.com/wall-59595086_563728",
       "images": [
         "https://sun9-2.vkuserphoto.ru/s/v1/ig2/DKh6u7We8CBd39lqrUnSsWAU4AVBF0Mo42Hz--MeSyTGyl_q1fje_2K79JMkLJl6pdf7SWCNkBIC4or496Bd7L5EFJ34Hw.jpg?quality=95&crop=0,0,779,924&as=32x38,48x57,72x85,108x128,160x190,240x285,360x427,480x569,540x641,640x759,720x854,779x924&from=bu&cs=779x0"
@@ -166,7 +262,7 @@
       "source_id": "vk_ygapchik",
       "type": "image",
       "content": "",
-      "rating": 2,
+      "rating": 7,
       "original_url": "https://vk.com/wall-59595086_563725",
       "images": [
         "https://sun9-55.vkuserphoto.ru/s/v1/ig2/hNlxD3L5lqJaOZaCfVzuIm1QCx6L0cvCp41m-xJfz7rZ8cFy_HeMOR8GCrC-r_JNgk5As6Qg4E3bJkKL_LtJdMdrA-ntnA.jpg?quality=95&crop=0,0,808,1176&as=32x47,48x70,72x105,108x157,160x233,240x349,360x524,480x699,540x786,640x931,720x1048,808x1176&from=bu&cs=808x0"
@@ -178,7 +274,7 @@
       "source_id": "vk_smeh_u_rechki",
       "type": "mixed",
       "content": "#Смехуречки #Приколы #Смех #Юмор #Ржака",
-      "rating": 0,
+      "rating": 1,
       "original_url": "https://vk.com/wall-146746714_160491",
       "images": [
         "https://sun9-81.vkuserphoto.ru/s/v1/ig2/ozTNNtebnTSSBaG4sKQqmeikp5GLwjT3J_lPSW93hneQpH8z8AZXbTzVJQOc0217IueRBqpSmTSCuD-qbY7yJwMW.jpg?quality=96&as=32x42,48x64,72x95,108x143,160x212,240x318,360x477,480x636,540x715,640x847,720x953,1080x1430,1114x1475&from=bu&cs=1114x0"
@@ -190,7 +286,7 @@
       "source_id": "vk_smeh_u_rechki",
       "type": "mixed",
       "content": "#Смехуречки #Приколы #Смех #Юмор #Ржака",
-      "rating": 1,
+      "rating": 2,
       "original_url": "https://vk.com/wall-146746714_160489",
       "images": [
         "https://sun9-56.vkuserphoto.ru/s/v1/ig2/EQdgctjOw8-5aWamUCh4MclEVbWakpsTGiosIREvZZh80l8HEMoLNeSD2gnVFprHHrQbS1hAX31EiASRo3zpeQI0AGpJyw.jpg?quality=96&as=32x31,48x47,72x70,108x106,160x157,240x235,360x352,480x470,540x528,640x626,720x704,787x770&from=bu&cs=787x0"
@@ -328,7 +424,7 @@
       "source_id": "vk_jokesss",
       "type": "image",
       "content": "",
-      "rating": 0,
+      "rating": 4,
       "original_url": "https://vk.com/wall-28468381_422503",
       "images": [
         "https://sun9-65.vkuserphoto.ru/s/v1/ig2/vAM6cHUwPUTKFj1oPtMV_uw-eVq21RXozU4IU_EMB2OZxje_YhYqOyFk4UaxnohwaAhHm_kA2DDph1TYg-8NMVmQ4IiDhw.jpg?quality=95&crop=0,0,1054,1279&as=32x39,48x58,72x87,108x131,160x194,240x291,360x437,480x582,540x655,640x777,720x874,1054x1279&from=bu&cs=1054x0"
@@ -340,7 +436,7 @@
       "source_id": "vk_ygapchik",
       "type": "image",
       "content": "",
-      "rating": 4,
+      "rating": 12,
       "original_url": "https://vk.com/wall-59595086_563716",
       "images": [
         "https://sun9-56.vkuserphoto.ru/s/v1/ig2/umSqaKph-ZAvdIiw5JSJ9oP28Lj6jvyj3MIWscNCFzHhngCHlEjGY22ughX4K-zBLUkRUu4FSAZWXjiaY0QLVke4.jpg?quality=95&crop=0,0,808,1176&as=32x47,48x70,72x105,108x157,160x233,240x349,360x524,480x699,540x786,640x931,720x1048,808x1176&from=bu&cs=808x0"
@@ -364,7 +460,7 @@
       "id": "tg_uboiny_yumor_59898",
       "source_id": "tg_uboiny_yumor",
       "content": "",
-      "rating": 1070,
+      "rating": 1075,
       "images": [
         "https://quotes-api.rustasmand.workers.dev/images/tg_uboiny_yumor_59898.jpg"
       ],
@@ -376,7 +472,7 @@
       "id": "tg_uboiny_yumor_59897",
       "source_id": "tg_uboiny_yumor",
       "content": "",
-      "rating": 1334,
+      "rating": 1339,
       "images": [
         "https://quotes-api.rustasmand.workers.dev/images/tg_uboiny_yumor_59897.jpg"
       ],
@@ -388,7 +484,7 @@
       "id": "tg_uboiny_yumor_59896",
       "source_id": "tg_uboiny_yumor",
       "content": "",
-      "rating": 1560,
+      "rating": 1564,
       "images": [
         "https://quotes-api.rustasmand.workers.dev/images/tg_uboiny_yumor_59896.jpg"
       ],
@@ -400,7 +496,7 @@
       "id": "tg_uboiny_yumor_59895",
       "source_id": "tg_uboiny_yumor",
       "content": "",
-      "rating": 1892,
+      "rating": 1893,
       "images": [
         "https://quotes-api.rustasmand.workers.dev/images/tg_uboiny_yumor_59895.jpg"
       ],
@@ -412,7 +508,7 @@
       "id": "tg_uboiny_yumor_59893",
       "source_id": "tg_uboiny_yumor",
       "content": "",
-      "rating": 2054,
+      "rating": 2056,
       "images": [
         "https://quotes-api.rustasmand.workers.dev/images/tg_uboiny_yumor_59893.jpg"
       ],
@@ -424,7 +520,7 @@
       "id": "tg_uboiny_yumor_59892",
       "source_id": "tg_uboiny_yumor",
       "content": "",
-      "rating": 2085,
+      "rating": 2087,
       "images": [
         "https://quotes-api.rustasmand.workers.dev/images/tg_uboiny_yumor_59892.jpg"
       ],
@@ -436,7 +532,7 @@
       "id": "tg_ithumor_16247",
       "source_id": "tg_ithumor",
       "content": "",
-      "rating": 12099,
+      "rating": 12110,
       "images": [
         "https://quotes-api.rustasmand.workers.dev/images/tg_ithumor_16247.jpg"
       ],
@@ -448,7 +544,7 @@
       "id": "tg_ithumor_16242",
       "source_id": "tg_ithumor",
       "content": "",
-      "rating": 11559,
+      "rating": 11581,
       "images": [
         "https://quotes-api.rustasmand.workers.dev/images/tg_ithumor_16242.jpg"
       ],
@@ -460,7 +556,7 @@
       "id": "tg_ithumor_16237",
       "source_id": "tg_ithumor",
       "content": "",
-      "rating": 13038,
+      "rating": 13045,
       "images": [
         "https://quotes-api.rustasmand.workers.dev/images/tg_ithumor_16237.jpg"
       ],
@@ -472,7 +568,7 @@
       "id": "tg_ithumor_16232",
       "source_id": "tg_ithumor",
       "content": "",
-      "rating": 11412,
+      "rating": 11415,
       "images": [
         "https://quotes-api.rustasmand.workers.dev/images/tg_ithumor_16232.jpg"
       ],
@@ -484,7 +580,7 @@
       "id": "tg_ithumor_16230",
       "source_id": "tg_ithumor",
       "content": "",
-      "rating": 11220,
+      "rating": 11224,
       "images": [
         "https://quotes-api.rustasmand.workers.dev/images/tg_ithumor_16230.jpg"
       ],
@@ -496,7 +592,7 @@
       "id": "tg_ithumor_16226",
       "source_id": "tg_ithumor",
       "content": "",
-      "rating": 12395,
+      "rating": 12398,
       "images": [
         "https://quotes-api.rustasmand.workers.dev/images/tg_ithumor_16226.jpg"
       ],
@@ -508,7 +604,7 @@
       "id": "tg_ithumor_16225",
       "source_id": "tg_ithumor",
       "content": "",
-      "rating": 12642,
+      "rating": 12646,
       "images": [
         "https://quotes-api.rustasmand.workers.dev/images/tg_ithumor_16225.jpg"
       ],
@@ -520,7 +616,7 @@
       "id": "tg_korporatcyazla_14377615509111938",
       "source_id": "tg_korporatcyazla",
       "content": "",
-      "rating": 76,
+      "rating": 147,
       "images": [
         "https://quotes-api.rustasmand.workers.dev/images/tg_korporatcyazla_6448.jpg",
         "https://quotes-api.rustasmand.workers.dev/images/tg_korporatcyazla_6449.jpg",
@@ -538,7 +634,7 @@
       "source_id": "vk_prikol_sms_smex",
       "type": "image",
       "content": "",
-      "rating": 3,
+      "rating": 6,
       "original_url": "https://vk.com/wall-83492255_394752",
       "images": [
         "https://sun9-87.vkuserphoto.ru/s/v1/ig2/Wbtm-GV7zPEWeH0l-hN83wD5Gq8bWaNH47SWDqgg5U2rl2wJO9ojSfCDQ_EK9-m4nhWycfU_oD6N8lO1OR0SN8QqdT8KZA.jpg?quality=96&as=32x45,48x68,72x101,108x152,160x226,240x338,360x507,480x677,540x761,640x902,720x1015,908x1280&from=bu&cs=908x0"
@@ -550,7 +646,7 @@
       "source_id": "vk_ygapchik",
       "type": "image",
       "content": "",
-      "rating": 7,
+      "rating": 9,
       "original_url": "https://vk.com/wall-59595086_563704",
       "images": [
         "https://sun9-71.vkuserphoto.ru/s/v1/ig2/pePlCr0sVVT7kjwVVcwau79LeYuAhnp8OrNUCf37-NmouFGkuwdskY3FszZdQ7VZ3lghe3XrqIR0WX7-iZh2XQQafg73BA.jpg?quality=95&crop=0,0,808,1053&as=32x42,48x63,72x94,108x141,160x209,240x313,360x469,480x626,540x704,640x834,720x938,808x1053&from=bu&cs=808x0"
@@ -586,7 +682,7 @@
       "source_id": "vk_ostroumor",
       "type": "image",
       "content": "",
-      "rating": 97,
+      "rating": 187,
       "original_url": "https://vk.com/wall-93463988_878611",
       "images": [
         "https://sun9-53.vkuserphoto.ru/s/v1/ig2/w-oGPwCnR1BcJ7VT6CCqFWdbi_cxOI2qMdLVDgTOz-4d5srpOi6BDp0V-FiR12TYIVw3nBFzE3UlDBxMo5ThGflu.jpg?quality=96&as=32x32,48x48,72x72,108x108,160x160,240x240,360x360,480x480,540x540,640x640,720x720,765x765&from=bu&cs=765x0"
@@ -598,7 +694,7 @@
       "source_id": "vk_ostroumor",
       "type": "image",
       "content": "",
-      "rating": 205,
+      "rating": 208,
       "original_url": "https://vk.com/wall-93463988_878288",
       "images": [
         "https://sun9-53.vkuserphoto.ru/s/v1/ig2/jyGWztwVkFgZ2N2qaZFToF6SiO4q_k17C6Hrqhx1Sro5jWsADhrFlRAIH1INc884ks7HrmIpxEpiBn6teqKDtIAF3W4g7g.jpg?quality=96&as=32x32,48x48,72x72,108x108,160x160,240x240,360x360,480x480,540x540,640x640,720x720,765x765&from=bu&cs=765x0"
@@ -610,7 +706,7 @@
       "source_id": "vk_ostroumor",
       "type": "image",
       "content": "",
-      "rating": 890,
+      "rating": 899,
       "original_url": "https://vk.com/wall-93463988_877757",
       "images": [
         "https://sun9-8.vkuserphoto.ru/s/v1/ig2/pin8JRKlzsoPSM3-m1sI7tdLc235gzG3mCot8_YeqnnlI5g7G3PIivSYc5e3L5Ot_lDOkDUDEEp_tXNDqVYakbLz.jpg?quality=96&as=32x32,48x48,72x72,108x108,160x160,240x240,360x360,480x480,540x540,640x640,720x720,765x765&from=bu&cs=765x0"
@@ -622,7 +718,7 @@
       "source_id": "vk_ygapchik",
       "type": "image",
       "content": "",
-      "rating": 32,
+      "rating": 40,
       "original_url": "https://vk.com/wall-59595086_563696",
       "images": [
         "https://sun9-4.vkuserphoto.ru/s/v1/ig2/5TzZPdX-6KtXhdvpg1KPHMM3vXuhEhF6TxaCkPWOAOiW_5VzxfYgiDnfFuG_lOze3HK3R9QDEi4tqI3sykDmxMB3YDluhg.jpg?quality=95&crop=0,22,808,1212&as=32x48,48x72,72x108,108x162,160x240,240x360,360x540,480x720,540x810,640x960,720x1080,808x1212&from=bu&cs=808x0"
@@ -634,7 +730,7 @@
       "source_id": "vk_ygapchik",
       "type": "image",
       "content": "",
-      "rating": 28,
+      "rating": 67,
       "original_url": "https://vk.com/wall-59595086_563694",
       "images": [
         "https://sun9-71.vkuserphoto.ru/s/v1/ig2/1PIb2JEyduU6AelWxhzjLEI7jkB8dx4TW0oYyl3MXv5XBsJbqXgzf8-1bR0GjLuk8YcU1S1blUePQXQGJQ16LO6zpIcrHA.jpg?quality=95&crop=0,0,790,946&as=32x38,48x57,72x86,108x129,160x192,240x287,360x431,480x575,540x647,640x766,720x862,790x946&from=bu&cs=790x0"
@@ -646,7 +742,7 @@
       "source_id": "vk_ygapchik",
       "type": "image",
       "content": "",
-      "rating": 46,
+      "rating": 78,
       "original_url": "https://vk.com/wall-59595086_563658",
       "images": [
         "https://sun9-77.vkuserphoto.ru/s/v1/ig2/8ZXGWZ6i-tHndW79v1UPD-UHyHKZmzMY_GAWd2GhhegFXPFgFGob49HspRh65b9wNS6J5mAluoAnQa3zRhBNF9A5vBqqxQ.jpg?quality=95&crop=0,0,808,1176&as=32x47,48x70,72x105,108x157,160x233,240x349,360x524,480x699,540x786,640x931,720x1048,808x1176&from=bu&cs=808x0"
@@ -658,7 +754,7 @@
       "source_id": "vk_smeh_u_rechki",
       "type": "mixed",
       "content": "#Смехуречки #Приколы #Смех #Юмор #Ржака",
-      "rating": 2,
+      "rating": 3,
       "original_url": "https://vk.com/wall-146746714_160484",
       "images": [
         "https://sun9-84.vkuserphoto.ru/s/v1/ig2/x4gIaqIWgQSh7w9c4lySgnKIYGhZOHTskGV7z5xKbEhQH-F0HHi5fpjUgSgTj0bv78IzpFAd3uJ5DB5r2DlHiy7fB-x5tg.jpg?quality=96&as=32x36,48x54,72x82,108x122,160x181,240x272,360x408,480x544,540x612,640x725,720x816,1038x1176&from=bu&cs=1038x0"
@@ -681,7 +777,7 @@
       "id": "tg_uboiny_yumor_59901",
       "source_id": "tg_uboiny_yumor",
       "content": "",
-      "rating": 658,
+      "rating": 667,
       "images": [
         "https://quotes-api.rustasmand.workers.dev/images/tg_uboiny_yumor_59901.jpg"
       ],
@@ -693,7 +789,7 @@
       "id": "tg_ithumor_16250",
       "source_id": "tg_ithumor",
       "content": "",
-      "rating": 8886,
+      "rating": 8921,
       "images": [
         "https://quotes-api.rustasmand.workers.dev/images/tg_ithumor_16250.jpg"
       ],
@@ -705,7 +801,7 @@
       "id": "tg_ithumor_16246",
       "source_id": "tg_ithumor",
       "content": "",
-      "rating": 10181,
+      "rating": 10193,
       "images": [
         "https://quotes-api.rustasmand.workers.dev/images/tg_ithumor_16246.jpg"
       ],
@@ -717,7 +813,7 @@
       "id": "tg_ithumor_16236",
       "source_id": "tg_ithumor",
       "content": "",
-      "rating": 12094,
+      "rating": 12104,
       "images": [
         "https://quotes-api.rustasmand.workers.dev/images/tg_ithumor_16236.jpg"
       ],
@@ -730,7 +826,7 @@
       "source_id": "vk_jokesss",
       "type": "image",
       "content": "",
-      "rating": 68,
+      "rating": 82,
       "original_url": "https://vk.com/wall-28468381_422501",
       "images": [
         "https://sun9-53.vkuserphoto.ru/s/v1/ig2/r0hzNK2Gm0ToNKnMBe_dO4m_dZXW2WxV0Sn6ze2QGbFFsGxAhrIhm34OCb99oMYQwrwuve8c6EoxoIISQgbGdVqQQVuhww.jpg?quality=95&crop=7,0,1065,1421&as=32x43,48x64,72x96,108x144,160x213,240x320,360x480,480x640,540x720,640x854,720x961,1065x1421&from=bu&cs=1065x0"
@@ -754,7 +850,7 @@
       "source_id": "vk_ygapchik",
       "type": "image",
       "content": "",
-      "rating": 47,
+      "rating": 70,
       "original_url": "https://vk.com/wall-59595086_563648",
       "images": [
         "https://sun9-85.vkuserphoto.ru/s/v1/ig2/yyzS8Agc2-cgeQW4fzsk11lATOXyNvSPx4ieRnvDwQphZx08KDY-5pMlpvgF2TGCYU8_we_rbHtvBp1L9_qUladO.jpg?quality=95&crop=0,0,808,774&as=32x31,48x46,72x69,108x103,160x153,240x230,360x345,480x460,540x517,640x613,720x690,808x774&from=bu&cs=808x0"
@@ -766,7 +862,7 @@
       "source_id": "vk_ygapchik",
       "type": "image",
       "content": "",
-      "rating": 30,
+      "rating": 35,
       "original_url": "https://vk.com/wall-59595086_563640",
       "images": [
         "https://sun9-68.vkuserphoto.ru/s/v1/ig2/51M-8K4cRafxEKSGIQ3rIPX2zWX_In6MwXmqpFJCikyu0GstMB_gJV80MfgO_7o0NMIFkX8BJghIJAMuTejMMcwyvT3PGQ.jpg?quality=95&crop=0,0,849,1062&as=32x40,48x60,72x90,108x135,160x200,240x300,360x450,480x600,540x675,640x801,720x901,849x1062&from=bu&cs=849x0"
@@ -838,7 +934,7 @@
       "source_id": "vk_prikol_sms_smex",
       "type": "image",
       "content": "",
-      "rating": 53,
+      "rating": 54,
       "original_url": "https://vk.com/wall-83492255_394719",
       "images": [
         "https://sun9-15.vkuserphoto.ru/s/v1/ig2/crriq-IWUIPNKeSRB1k355q7p9wEQ7eSnYbRSFPImk2E12t3CNp_tgW8Sq84YMpsSeK7YnLCH7zJhzaJC2WJSLCq.jpg?quality=96&as=32x26,48x39,72x58,108x87,160x128,240x193,360x289,480x385,540x434,640x514,700x562&from=bu&cs=700x0"
@@ -874,7 +970,7 @@
       "source_id": "vk_ygapchik",
       "type": "image",
       "content": "",
-      "rating": 33,
+      "rating": 34,
       "original_url": "https://vk.com/wall-59595086_563629",
       "images": [
         "https://sun9-55.vkuserphoto.ru/s/v1/ig2/vIGS38B34iVucvRdHDPYe1xnwSaTkkn74kGQTaW9tFOrzTkQiy587fZK9olwLHrMDhaR9qoOKRRVrjeDZaZe9RaK.jpg?quality=95&crop=0,0,779,968&as=32x40,48x60,72x89,108x134,160x199,240x298,360x447,480x596,540x671,640x795,720x895,779x968&from=bu&cs=779x0"
@@ -909,7 +1005,7 @@
       "id": "tg_ithumor_16235",
       "source_id": "tg_ithumor",
       "content": "",
-      "rating": 12536,
+      "rating": 12553,
       "images": [
         "https://quotes-api.rustasmand.workers.dev/images/tg_ithumor_16235.jpg"
       ],
@@ -921,7 +1017,7 @@
       "id": "tg_ithumor_16229",
       "source_id": "tg_ithumor",
       "content": "",
-      "rating": 11970,
+      "rating": 11975,
       "images": [
         "https://quotes-api.rustasmand.workers.dev/images/tg_ithumor_16229.jpg"
       ],
@@ -934,7 +1030,7 @@
       "source_id": "vk_ostroumor",
       "type": "image",
       "content": "",
-      "rating": 70,
+      "rating": 74,
       "original_url": "https://vk.com/wall-93463988_878563",
       "images": [
         "https://sun9-83.vkuserphoto.ru/s/v1/ig2/Az4GFK1JgkXFBtZWChKOBziQmPl_LpJVCKEqU4Q-dBDjlsYClzUIT9GHsQSoom0sCfLsuJoShMOBtm3P4Wu0gD6e.jpg?quality=96&as=32x32,48x48,72x72,108x108,160x160,240x240,360x360,480x480,540x540,640x640,720x720,765x765&from=bu&cs=765x0"
@@ -946,7 +1042,7 @@
       "source_id": "vk_ygapchik",
       "type": "image",
       "content": "",
-      "rating": 125,
+      "rating": 161,
       "original_url": "https://vk.com/wall-59595086_563613",
       "images": [
         "https://sun9-69.vkuserphoto.ru/s/v1/ig2/yYEIoQrC9qs4hh7KBSHosMFT1cqFGOkJI-qK0yCozgjIr7yS9AR2on4qCquNseRpwj4ZTB3KrXAgjr9RiXCGvxLn.jpg?quality=95&crop=0,0,548,613&as=32x36,48x54,72x81,108x121,160x179,240x268,360x403,480x537,540x604,548x613&from=bu&cs=548x0"
@@ -985,7 +1081,7 @@
       "source_id": "bashorg_rf",
       "type": "text",
       "content": "Больше всего при посещении стоматолога меня бесит, когда он начинает отчитывать: «Почему раньше не пришли? Чего тянули?»\nЧего-чего? Деньги я собирал, вот чего.",
-      "rating": 135,
+      "rating": 136,
       "original_url": "https://башорг.рф/quote/470100",
       "added_at": "2026-12-13T15:57:18.042382+00:00"
     },
@@ -1030,7 +1126,7 @@
       "source_id": "vk_ostroumor",
       "type": "image",
       "content": "",
-      "rating": 246,
+      "rating": 250,
       "original_url": "https://vk.com/wall-93463988_878191",
       "images": [
         "https://sun9-70.vkuserphoto.ru/s/v1/ig2/kX_kGawGsGzzfOiQwkfhKP6_HeWt-R3JUZa26oMNi9Gsklm1AFIKIE36BOEdfJeLs9zIcTMQ0kXOErkbmg3VhkXx.jpg?quality=96&as=32x32,48x48,72x72,108x108,160x160,240x240,360x360,480x480,540x540,640x640,720x720,765x765&from=bu&cs=765x0"
@@ -1042,7 +1138,7 @@
       "source_id": "vk_ostroumor",
       "type": "image",
       "content": "",
-      "rating": 830,
+      "rating": 834,
       "original_url": "https://vk.com/wall-93463988_877650",
       "images": [
         "https://sun9-56.vkuserphoto.ru/s/v1/ig2/x2rGrGDDavBm0GCB_-iLcHJhIkAPVSMKPdXEp2SHjeC8kUoeog-n1BGbUZl01pPOg0U_WQKZYwcjgC2idFQqFiIN.jpg?quality=96&as=32x32,48x48,72x72,108x108,160x160,240x240,360x360,480x480,540x540,640x640,720x720,765x765&from=bu&cs=765x0"
@@ -1054,7 +1150,7 @@
       "source_id": "vk_jokesss",
       "type": "image",
       "content": "",
-      "rating": 31,
+      "rating": 36,
       "original_url": "https://vk.com/wall-28468381_422495",
       "images": [
         "https://sun9-45.vkuserphoto.ru/s/v1/ig2/0g-DS6R0Or_CyTKG2884anbOUG9d6aKRlQ1bgYjx6rjVaWDPF1L6ZjuG999r_nHDxp0ZFttvY4bvKR7ZU066Bm_z.jpg?quality=95&crop=7,0,632,791&as=32x40,48x60,72x90,108x135,160x200,240x300,360x451,480x601,540x676,632x791&from=bu&cs=632x0"
@@ -1066,7 +1162,7 @@
       "source_id": "vk_jokesss",
       "type": "image",
       "content": "",
-      "rating": 164,
+      "rating": 165,
       "original_url": "https://vk.com/wall-28468381_422442",
       "images": [
         "https://sun9-53.vkuserphoto.ru/s/v1/ig2/dQVivOhXn2I2JxH2Y-TDPafTHM1JzI7wvUniJIXP4lnfsaP7H0vDG-Yef2scww7NAMhp2BHxF1YjNg6b8QW-zLKw.jpg?quality=95&crop=0,0,640,510&as=32x25,48x38,72x57,108x86,160x127,240x191,360x287,480x382,540x430,640x510&from=bu&cs=640x0"
@@ -1102,7 +1198,7 @@
       "source_id": "vk_ygapchik",
       "type": "image",
       "content": "",
-      "rating": 38,
+      "rating": 39,
       "original_url": "https://vk.com/wall-59595086_563593",
       "images": [
         "https://sun9-54.vkuserphoto.ru/s/v1/ig2/eE3QEubaymsuZqdi44hj92QI45FKPE2HjXzh8CSTflmk3fD84ZsaeXHLlou1AiGQf7Pii88inIdBW6clP96hpormp5izSQ.jpg?quality=95&crop=0,0,808,1053&as=32x42,48x63,72x94,108x141,160x209,240x313,360x469,480x626,540x704,640x834,720x938,808x1053&from=bu&cs=808x0"
@@ -1137,7 +1233,7 @@
       "id": "tg_uboiny_yumor_59900",
       "source_id": "tg_uboiny_yumor",
       "content": "",
-      "rating": 897,
+      "rating": 903,
       "images": [
         "https://quotes-api.rustasmand.workers.dev/images/tg_uboiny_yumor_59900.jpg"
       ],
@@ -1149,7 +1245,7 @@
       "id": "tg_uboiny_yumor_59894",
       "source_id": "tg_uboiny_yumor",
       "content": "",
-      "rating": 2072,
+      "rating": 2073,
       "images": [
         "https://quotes-api.rustasmand.workers.dev/images/tg_uboiny_yumor_59894.jpg"
       ],
@@ -1161,7 +1257,7 @@
       "id": "tg_ithumor_16245",
       "source_id": "tg_ithumor",
       "content": "",
-      "rating": 13844,
+      "rating": 13869,
       "images": [
         "https://quotes-api.rustasmand.workers.dev/images/tg_ithumor_16245.jpg"
       ],
@@ -1173,7 +1269,7 @@
       "id": "tg_ithumor_16241",
       "source_id": "tg_ithumor",
       "content": "",
-      "rating": 11812,
+      "rating": 11823,
       "images": [
         "https://quotes-api.rustasmand.workers.dev/images/tg_ithumor_16241.jpg"
       ],
@@ -1185,7 +1281,7 @@
       "id": "tg_ithumor_16228",
       "source_id": "tg_ithumor",
       "content": "",
-      "rating": 13629,
+      "rating": 13643,
       "images": [
         "https://quotes-api.rustasmand.workers.dev/images/tg_ithumor_16228.jpg"
       ],
@@ -1197,7 +1293,7 @@
       "id": "tg_humor_video_prikoly_4083",
       "source_id": "tg_humor_video_prikoly",
       "content": "**Кажется, в этом году Деду Морозу придётся подвинуться — в город врывается Хоттабыч! 🧞‍♂️**\n\nВышел новый трейлер сказки «Хоттабыч», и, судя по всему, нас ждёт новогодний замес: древний джинн, новогодние пробки из верблюдов, невероятные приключения и юмор, который оценят и дети, и взрослые.\n\nАктёрский состав тоже огонь: Фёдор Бондарчук в роли джинна, Павел Прилучный, Роман Курцын, Надежда и Анна Михалковы и другие знакомые лица. Скучно точно не будет!\n\n🎬 «Хоттабыч» — в кино с 1 января 2027 года. Отличный повод начать праздники с магии, приключений и хорошей комедии!",
-      "rating": 10250,
+      "rating": 10274,
       "original_url": "https://t.me/humor_video_prikoly/4083",
       "added_at": "2026-12-13T15:57:18.042382+00:00",
       "type": "text"
@@ -1224,7 +1320,7 @@
       "source_id": "vk_ygapchik",
       "type": "image",
       "content": "",
-      "rating": 44,
+      "rating": 48,
       "original_url": "https://vk.com/wall-59595086_563574",
       "images": [
         "https://sun9-15.vkuserphoto.ru/s/v1/ig2/iQsd3KHy3dPmgIXGrtkF8txRDv78EzK2Np2RLJoQKNoUwuyIL2Lsin2Q4x2joSltOgpDLFuYZsy8Tk6-Nz5_W_pv.jpg?quality=95&crop=0,0,808,1176&as=32x47,48x70,72x105,108x157,160x233,240x349,360x524,480x699,540x786,640x931,720x1048,808x1176&from=bu&cs=808x0"
@@ -1287,7 +1383,7 @@
       "source_id": "vk_ostroumor",
       "type": "image",
       "content": "",
-      "rating": 828,
+      "rating": 844,
       "original_url": "https://vk.com/wall-93463988_878043",
       "images": [
         "https://sun9-66.vkuserphoto.ru/s/v1/ig2/yiFo9yKzU8_xODNLyXnTtGR0_GG-WxUOm0XElo8SJIuRc6gxeQ1C4K5o0XKC4YTS82yPLcWxPUGGYc-LtkQUrCNAZNAAcQ.jpg?quality=96&as=32x32,48x48,72x72,108x108,160x160,240x240,360x360,480x480,540x540,640x640,720x720,765x765&from=bu&cs=765x0"
@@ -1323,7 +1419,7 @@
       "source_id": "vk_ygapchik",
       "type": "image",
       "content": "",
-      "rating": 47,
+      "rating": 49,
       "original_url": "https://vk.com/wall-59595086_563548",
       "images": [
         "https://sun9-15.vkuserphoto.ru/s/v1/ig2/dl0HcNwxjfLb0qs76rWNNpkqcJHm1tFSwfMVnGeLUuYlkFR2Z9zXQ7wa2pWAFmTLszrKlYJEBc7pO-y46-2-NClH.jpg?quality=95&crop=0,0,808,1122&as=32x44,48x67,72x100,108x150,160x222,240x333,360x500,480x667,540x750,640x889,720x1000,808x1122&from=bu&cs=808x0"
@@ -1335,7 +1431,7 @@
       "source_id": "vk_ygapchik",
       "type": "image",
       "content": "",
-      "rating": 122,
+      "rating": 129,
       "original_url": "https://vk.com/wall-59595086_563537",
       "images": [
         "https://sun9-47.vkuserphoto.ru/s/v1/ig2/122k9ngEBqyV-1KK1opnxzbroPmbGlGh2ITqNfYneBlz-QFARreKfOkAtyjGxCrRTuP3cJeX3FYebpzddAISBCXn.jpg?quality=95&crop=0,0,771,1077&as=32x45,48x67,72x101,108x151,160x223,240x335,360x503,480x670,540x754,640x894,720x1006,771x1077&from=bu&cs=771x0"
@@ -1370,7 +1466,7 @@
       "id": "tg_ithumor_16244",
       "source_id": "tg_ithumor",
       "content": "",
-      "rating": 11914,
+      "rating": 11937,
       "images": [
         "https://quotes-api.rustasmand.workers.dev/images/tg_ithumor_16244.jpg"
       ],
@@ -1382,7 +1478,7 @@
       "id": "tg_ithumor_16239",
       "source_id": "tg_ithumor",
       "content": "",
-      "rating": 10920,
+      "rating": 10942,
       "images": [
         "https://quotes-api.rustasmand.workers.dev/images/tg_ithumor_16239.jpg"
       ],
@@ -1394,7 +1490,7 @@
       "id": "tg_ithumor_16234",
       "source_id": "tg_ithumor",
       "content": "",
-      "rating": 11342,
+      "rating": 11345,
       "images": [
         "https://quotes-api.rustasmand.workers.dev/images/tg_ithumor_16234.jpg"
       ],
@@ -1406,7 +1502,7 @@
       "id": "tg_ithumor_16227",
       "source_id": "tg_ithumor",
       "content": "",
-      "rating": 12259,
+      "rating": 12262,
       "images": [
         "https://quotes-api.rustasmand.workers.dev/images/tg_ithumor_16227.jpg"
       ],
@@ -1680,7 +1776,7 @@
       "source_id": "bashorg_rf",
       "type": "text",
       "content": "<xxx> А кто из олдов еще есть на БАШе?\n<Ares> Да никого\n<zoi> Вообще никого",
-      "rating": 460,
+      "rating": 461,
       "original_url": "https://башорг.рф/quote/470059",
       "added_at": "2026-12-13T11:09:18.923979+00:00"
     },
@@ -1689,7 +1785,7 @@
       "source_id": "bashorg_rf",
       "type": "text",
       "content": "Читаю башорг за 2004-2009 года, можно прямо по годам видеть как росло наше поколение. 😄",
-      "rating": 266,
+      "rating": 267,
       "original_url": "https://башорг.рф/quote/470058",
       "added_at": "2026-12-13T11:09:18.923979+00:00"
     },
@@ -2385,7 +2481,7 @@
       "source_id": "vk_ostroumor",
       "type": "image",
       "content": "",
-      "rating": 185,
+      "rating": 209,
       "original_url": "https://vk.com/wall-93463988_878486",
       "images": [
         "https://sun9-87.vkuserphoto.ru/s/v1/ig2/Pk6E8cctDOxwymoJ6pEbQ148q556Ay6JRtIuYmhnhz5KCbea9t9uNWZK7aQaY33IKdLDRG6E6LNCu5ypOF8pxdLL.jpg?quality=96&as=32x32,48x48,72x72,108x108,160x160,240x240,360x360,480x480,540x540,640x640,720x720,765x765&from=bu&cs=765x0"
@@ -2397,7 +2493,7 @@
       "source_id": "vk_jokesss",
       "type": "image",
       "content": "",
-      "rating": 45,
+      "rating": 48,
       "original_url": "https://vk.com/wall-28468381_422491",
       "images": [
         "https://sun9-64.vkuserphoto.ru/s/v1/ig2/Wh0UWbJ9hVdlIM6P5TBgDO3ox-IhlM24vmcJqSn7Mz9euXvqaihM7W29aKofNrK6bSmZniQNisF_or36QGlPfcAu.jpg?quality=95&crop=0,0,639,626&as=32x31,48x47,72x71,108x106,160x157,240x235,360x353,480x470,540x529,639x626&from=bu&cs=639x0"
@@ -2445,7 +2541,7 @@
       "source_id": "vk_smeh_u_rechki",
       "type": "mixed",
       "content": "#Смехуречки #Приколы #Смех #Юмор #Ржака",
-      "rating": 16,
+      "rating": 17,
       "original_url": "https://vk.com/wall-146746714_160470",
       "images": [
         "https://sun9-4.vkuserphoto.ru/s/v1/ig2/U88Ez_lu-2wBsIgoByNjywjrLL2PyfnPx6Y_pPKuaGnC14Ycztej0Qbvj2KYPKFyWrFlCvRMT-k9ZOO1vADDcyXO1SPXxQ.jpg?quality=96&as=32x20,48x30,72x45,108x67,160x100,240x150,360x224,480x299,540x337,640x399,720x449,1080x673,1280x798,1301x811&from=bu&cs=1301x0"
@@ -2456,7 +2552,7 @@
       "id": "tg_ithumor_16238",
       "source_id": "tg_ithumor",
       "content": "KornShell в Windows",
-      "rating": 11952,
+      "rating": 11966,
       "images": [
         "https://quotes-api.rustasmand.workers.dev/images/tg_ithumor_16238.jpg"
       ],
@@ -2468,7 +2564,7 @@
       "id": "tg_ithumor_16233",
       "source_id": "tg_ithumor",
       "content": "",
-      "rating": 12642,
+      "rating": 12645,
       "images": [
         "https://quotes-api.rustasmand.workers.dev/images/tg_ithumor_16233.jpg"
       ],
@@ -2585,7 +2681,7 @@
       "id": "tg_uboiny_yumor_59899",
       "source_id": "tg_uboiny_yumor",
       "content": "",
-      "rating": 1027,
+      "rating": 1031,
       "images": [
         "https://quotes-api.rustasmand.workers.dev/images/tg_uboiny_yumor_59899.jpg"
       ],
@@ -2597,7 +2693,7 @@
       "id": "tg_ithumor_16252",
       "source_id": "tg_ithumor",
       "content": "",
-      "rating": 8076,
+      "rating": 8117,
       "images": [
         "https://quotes-api.rustasmand.workers.dev/images/tg_ithumor_16252.jpg"
       ],
@@ -2609,7 +2705,7 @@
       "id": "tg_ithumor_16243",
       "source_id": "tg_ithumor",
       "content": "",
-      "rating": 11326,
+      "rating": 11347,
       "images": [
         "https://quotes-api.rustasmand.workers.dev/images/tg_ithumor_16243.jpg"
       ],
@@ -2621,7 +2717,7 @@
       "id": "tg_humor_video_prikoly_4093",
       "source_id": "tg_humor_video_prikoly",
       "content": "Кот освоил «вжух». Заклинание «потише» пока в работе 😹🪄",
-      "rating": 7920,
+      "rating": 7960,
       "images": [
         "https://quotes-api.rustasmand.workers.dev/images/tg_humor_video_prikoly_4093.jpg"
       ],
@@ -2634,7 +2730,7 @@
       "source_id": "bashorg_rf",
       "type": "text",
       "content": "В детском саду папа забирает сына вечером.\nВоспитатель: Вы сегодня обкакались\nПапа: нет, вы",
-      "rating": 29,
+      "rating": 31,
       "original_url": "https://башорг.рф/quote/470111",
       "added_at": "2026-12-13T07:45:36.351235+00:00"
     },
@@ -2664,7 +2760,7 @@
       "source_id": "vk_ostroumor",
       "type": "image",
       "content": "",
-      "rating": 200,
+      "rating": 205,
       "original_url": "https://vk.com/wall-93463988_878418",
       "images": [
         "https://sun9-87.vkuserphoto.ru/s/v1/ig2/Po7Wj-S8FRv52sAJjL5e2TqSVpYC_uwnFmfgZWxPoR1iTnF6QJCGfBkQRfPvOorOjwMz6nA9C_ET-9DNtTdStowY.jpg?quality=96&as=32x32,48x48,72x72,108x108,160x160,240x240,360x360,480x480,540x540,640x640,720x720,765x765&from=bu&cs=765x0"
@@ -2676,7 +2772,7 @@
       "source_id": "vk_ostroumor",
       "type": "image",
       "content": "",
-      "rating": 2589,
+      "rating": 2611,
       "original_url": "https://vk.com/wall-93463988_877940",
       "images": [
         "https://sun9-64.vkuserphoto.ru/s/v1/ig2/FkaLEQeV1UG2m6fcfomJymHdWUswzjyCljsqRAW3WBa-Q5rESXHnt3p-dk6UlOHj7bLBdoHdvXLHgmYvAZMQAndMZ_-8Ug.jpg?quality=96&as=32x32,48x48,72x72,108x108,160x160,240x240,360x360,480x480,540x540,640x640,720x720,765x765&from=bu&cs=765x0"
@@ -2688,7 +2784,7 @@
       "source_id": "vk_jokesss",
       "type": "image",
       "content": "",
-      "rating": 240,
+      "rating": 249,
       "original_url": "https://vk.com/wall-28468381_422486",
       "images": [
         "https://sun9-70.vkuserphoto.ru/s/v1/ig2/_II5GuqNsiveoC1Z2pNwl2sw5Jwl6XHxIeZaFUjzuzES9qGE1rVUC7ZXJjG0jww91luDXdePIfF8VUw_ShyhYjdG.jpg?quality=95&crop=0,0,1254,1254&as=32x32,48x48,72x72,108x108,160x160,240x240,360x360,480x480,540x540,640x640,720x720,1080x1080,1254x1254&from=bu&cs=1254x0"
@@ -2736,7 +2832,7 @@
       "source_id": "vk_smeh_u_rechki",
       "type": "mixed",
       "content": "#Смехуречки #Приколы #Смех #Юмор #Ржака",
-      "rating": 17,
+      "rating": 18,
       "original_url": "https://vk.com/wall-146746714_160462",
       "images": [
         "https://sun9-8.vkuserphoto.ru/s/v1/ig2/P8P1usGKxDQCMOFXyMvJqSetKsQLteW-cmqOl0eYiWkUDygdTLAHjSt2CJEOqqxDZvPUj5O6QfBrH5g2f4ri62XqlReuzg.jpg?quality=96&as=32x40,48x59,72x89,108x134,160x198,240x297,360x445,480x594,540x668,640x792,720x891,1080x1336,1135x1404&from=bu&cs=1135x0"
@@ -2759,7 +2855,7 @@
       "id": "tg_korporatcyazla_14377177476239986",
       "source_id": "tg_korporatcyazla",
       "content": "",
-      "rating": 518,
+      "rating": 531,
       "images": [
         "https://quotes-api.rustasmand.workers.dev/images/tg_korporatcyazla_6441.jpg",
         "https://quotes-api.rustasmand.workers.dev/images/tg_korporatcyazla_6442.jpg",
@@ -2774,7 +2870,7 @@
       "id": "tg_korporatcyazla_14376474023114922",
       "source_id": "tg_korporatcyazla",
       "content": "",
-      "rating": 630,
+      "rating": 637,
       "images": [
         "https://quotes-api.rustasmand.workers.dev/images/tg_korporatcyazla_6429.jpg",
         "https://quotes-api.rustasmand.workers.dev/images/tg_korporatcyazla_6430.jpg",
@@ -2818,7 +2914,7 @@
       "source_id": "vk_ostroumor",
       "type": "mixed",
       "content": "В Самарской области судебные приставы задержали жителя Прокопьевска во время циркового представления: мужчина задолжал более миллиона рублей по алиментам. С 2019 года деньги на содержание ребенка не доходили до адресата, а сам плательщик уходил от представителей ведомства. После смены мест жительства и уклонения от обязательств должника объявили в исполнительный розыск. В управлении ФССП по Кузбассу уточнили, что гражданин разъезжал по стране, работая клоуном в передвижном цирке.\n\nАртиста обнаружили во время одного из выступлений в Самарской области. После беседы с судебными приставами мужчина приступил к погашению накопившейся задолженности. Клоунская гастрольная география и миллионный алиментный долг сошлись в одной точке: после беседы с приставами мужчина приступил к погашению накопленной задолженности.",
-      "rating": 22,
+      "rating": 23,
       "original_url": "https://vk.com/wall-93463988_877884",
       "images": [
         "https://sun9-49.vkuserphoto.ru/s/v1/ig2/Pfto5ViBTk9K1FmLLD-BHYGKyA-JdsHGvsh0B6KH_CQ6ydCi3xBmz05VTH1fH15e6Ig7DfIjTOV0-qWLKPdbNW8xPR-wKQ.jpg?quality=96&as=32x33,48x49,72x74,108x111,160x164,240x246,360x369,480x492,540x553,640x656,720x738,1080x1106,1264x1295&from=bu&cs=1264x0"
@@ -2898,7 +2994,7 @@
       "id": "tg_ithumor_16251",
       "source_id": "tg_ithumor",
       "content": "",
-      "rating": 9164,
+      "rating": 9221,
       "images": [
         "https://quotes-api.rustasmand.workers.dev/images/tg_ithumor_16251.jpg"
       ],
@@ -2935,7 +3031,7 @@
       "source_id": "vk_ostroumor",
       "type": "image",
       "content": "",
-      "rating": 333,
+      "rating": 341,
       "original_url": "https://vk.com/wall-93463988_878378",
       "images": [
         "https://sun9-49.vkuserphoto.ru/s/v1/ig2/Pvx8Bi-8q_jQJ2fp0CyjXi_V_YDHs73sOssd-65_dK6y3RfFvnCnrWxmmIJsyrDKfV4lyAv3SsZE5-x7bIrnmLfF.jpg?quality=96&as=32x32,48x48,72x72,108x108,160x160,240x240,360x360,480x480,540x540,640x640,720x720,765x765&from=bu&cs=765x0"
@@ -2947,7 +3043,7 @@
       "source_id": "vk_ostroumor",
       "type": "image",
       "content": "",
-      "rating": 1154,
+      "rating": 1166,
       "original_url": "https://vk.com/wall-93463988_877838",
       "images": [
         "https://sun9-69.vkuserphoto.ru/s/v1/ig2/HFQJV9RZFN-9B8qzXyRG8ZnpBEop9kfgk6zjM2Y_ZRgqsc9-KwjWen0h2NMsqgl1T-x15L9n5c-qH6tlB4xcufa_.jpg?quality=96&as=32x32,48x48,72x72,108x108,160x160,240x240,360x360,480x480,540x540,640x640,720x720,765x765&from=bu&cs=765x0"
@@ -3042,7 +3138,7 @@
       "id": "tg_uboiny_yumor_59891",
       "source_id": "tg_uboiny_yumor",
       "content": "",
-      "rating": 3177,
+      "rating": 3180,
       "images": [
         "https://quotes-api.rustasmand.workers.dev/images/tg_uboiny_yumor_59891.jpg"
       ],
@@ -3054,7 +3150,7 @@
       "id": "tg_uboiny_yumor_59890",
       "source_id": "tg_uboiny_yumor",
       "content": "",
-      "rating": 3235,
+      "rating": 3237,
       "images": [
         "https://quotes-api.rustasmand.workers.dev/images/tg_uboiny_yumor_59890.jpg"
       ],
@@ -3066,7 +3162,7 @@
       "id": "tg_uboiny_yumor_59889",
       "source_id": "tg_uboiny_yumor",
       "content": "",
-      "rating": 3425,
+      "rating": 3427,
       "images": [
         "https://quotes-api.rustasmand.workers.dev/images/tg_uboiny_yumor_59889.jpg"
       ],
@@ -3078,7 +3174,7 @@
       "id": "tg_uboiny_yumor_59888",
       "source_id": "tg_uboiny_yumor",
       "content": "",
-      "rating": 4532,
+      "rating": 4534,
       "images": [
         "https://quotes-api.rustasmand.workers.dev/images/tg_uboiny_yumor_59888.jpg"
       ],
@@ -3277,114 +3373,6 @@
       "original_url": "https://t.me/Yumor/59872",
       "added_at": "2026-12-13T03:36:01.734363+00:00",
       "type": "image"
-    },
-    {
-      "id": "vk_prikol_sms_smex_394741",
-      "source_id": "vk_prikol_sms_smex",
-      "type": "image",
-      "content": "",
-      "rating": 7,
-      "original_url": "https://vk.com/wall-83492255_394741",
-      "images": [
-        "https://sun9-62.vkuserphoto.ru/s/v1/ig2/KkUK-9eWGvMw9bYNk1IfIccxqTOSprngXdZ4CzKLJFFjQuf08cwGRN_dtTl4jxaf9lgVjvdZDNn5VIZtIWDEcbLUUm7yXQ.jpg?quality=96&as=32x24,48x37,72x55,108x82,160x122,240x183,360x275,480x366,540x412,640x488,720x549,1080x824&from=bu&cs=1080x0"
-      ],
-      "added_at": "2026-12-13T01:19:53.194458+00:00"
-    },
-    {
-      "id": "vk_prikol_sms_smex_394724",
-      "source_id": "vk_prikol_sms_smex",
-      "type": "image",
-      "content": "",
-      "rating": 12,
-      "original_url": "https://vk.com/wall-83492255_394724",
-      "images": [
-        "https://sun9-82.vkuserphoto.ru/s/v1/ig2/BVsuNPUeprR5D-0xTY29pfBEKWt-_iLBQQ6lqp6k_kHAYMp2X3KjkuFh9W2YHP4pgvs2q6OmBdJGqltj810APE69.jpg?quality=96&as=32x32,48x48,72x72,108x108,160x160,240x240,360x360,480x480,540x540,640x640,720x720,1080x1080,1243x1243&from=bu&cs=1243x0"
-      ],
-      "added_at": "2026-12-13T01:19:53.194458+00:00"
-    },
-    {
-      "id": "vk_ostroumor_877824",
-      "source_id": "vk_ostroumor",
-      "type": "mixed",
-      "content": "Глава Гурьевского округа Кузбасса Станислав Черданцев выдал землякам демографическое задание: к 2035 году по пять детей в семье, а не выполнившим план — выселение. В личной демографической ведомости 43-летнего чиновника на этот момент числятся двое детей: дочь 12 лет и сын 16 лет, так что до норматива осталось добрать троих. Первый брак Черданцева распался в 2022 году, после развода он вскоре снова женился, но второй брак продержался всего год.\n\nОбе бывшие супруги чиновника рассказали, что в разговорах с ними он желания стать отцом пятерых детей не выражал. При этом он заявлял, что ещё в 2024 году запретил местным жителям разводиться, и предлагал возродить 17 исчезнувших деревень со строительством жилья для многодетных семей. Архитектура демографического плана собирается из пяти детей по норме, 17 деревень под застройку и дороги из округа для невписавшихся в рождаемость.",
-      "rating": 100,
-      "original_url": "https://vk.com/wall-93463988_877824",
-      "images": [
-        "https://sun9-61.vkuserphoto.ru/s/v1/ig2/nvXoRUS5Y9oFMWmgAVmUAsqI8089C21KxP_N-hPCURT7o4tA2KpFig2USyREaXjuyRSgf5nPaK_rmf8wkJT0jGX1mBlrzw.jpg?quality=96&as=32x27,48x41,72x61,108x92,160x136,240x204,360x306,480x408,540x459,640x544,720x612,1080x919,1280x1089,1440x1225,1600x1361&from=bu&cs=1600x0"
-      ],
-      "added_at": "2026-12-13T01:19:53.194458+00:00"
-    },
-    {
-      "id": "vk_ostroumor_877336",
-      "source_id": "vk_ostroumor",
-      "type": "image",
-      "content": "",
-      "rating": 2810,
-      "original_url": "https://vk.com/wall-93463988_877336",
-      "images": [
-        "https://sun9-65.vkuserphoto.ru/s/v1/ig2/1SX-kP-Ed5hjttLurYGGMrvAW6a7aIhp47gMKzRXrZdMpUtINzS3xs5-2wv4WsBUtIBncnt-Oxl5xepYWxXyu2h4.jpg?quality=96&as=32x32,48x48,72x72,108x108,160x160,240x240,360x360,480x480,540x540,640x640,720x720,765x765&from=bu&cs=765x0"
-      ],
-      "added_at": "2026-12-13T01:19:53.194458+00:00"
-    },
-    {
-      "id": "vk_jokesss_422257",
-      "source_id": "vk_jokesss",
-      "type": "image",
-      "content": "",
-      "rating": 547,
-      "original_url": "https://vk.com/wall-28468381_422257",
-      "images": [
-        "https://sun9-72.vkuserphoto.ru/s/v1/ig2/r6bhna60TUOQ5UOte0iXJvbwBQ23aWAWqlORw7H04gK2A1UFVUAJwnJs2s89eAPwCC6CdKT6PbOZIGVDIoW-yTmeqUaOHw.jpg?quality=95&crop=0,0,960,1279&as=32x43,48x64,72x96,108x144,160x213,240x320,360x480,480x639,540x719,640x853,720x959,960x1279&from=bu&cs=960x0"
-      ],
-      "added_at": "2026-12-13T01:19:53.194458+00:00"
-    },
-    {
-      "id": "vk_ygapchik_563336",
-      "source_id": "vk_ygapchik",
-      "type": "image",
-      "content": "",
-      "rating": 34,
-      "original_url": "https://vk.com/wall-59595086_563336",
-      "images": [
-        "https://sun9-46.vkuserphoto.ru/s/v1/ig2/kRJP8oyefHtaUSYXYg_8wNw7MsNKxNvhVsetYTCirzIX5c1Vbos6v60mlLFzXiwfje5UeT9lfSxPmFCMkauIF1ZG.jpg?quality=95&crop=0,0,807,878&as=32x35,48x52,72x78,108x117,160x174,240x261,360x392,480x522,540x587,640x696,720x783,807x878&from=bu&cs=807x0"
-      ],
-      "added_at": "2026-12-13T01:19:53.194458+00:00"
-    },
-    {
-      "id": "vk_ygapchik_563311",
-      "source_id": "vk_ygapchik",
-      "type": "image",
-      "content": "",
-      "rating": 127,
-      "original_url": "https://vk.com/wall-59595086_563311",
-      "images": [
-        "https://sun9-7.vkuserphoto.ru/s/v1/ig2/jWYFtMyEWjDPpjeQgMRm_CuFezhuc4LCSW7fhHMOANq0Drzfk_8FE8csDHczuh-9gn8bq1rCwq9LJTyH7-afE9Zoy5THnA.jpg?quality=95&crop=0,0,808,1007&as=32x40,48x60,72x90,108x135,160x199,240x299,360x449,480x598,540x673,640x798,720x897,808x1007&from=bu&cs=808x0"
-      ],
-      "added_at": "2026-12-13T01:19:53.194458+00:00"
-    },
-    {
-      "id": "vk_smeh_u_rechki_160452",
-      "source_id": "vk_smeh_u_rechki",
-      "type": "mixed",
-      "content": "#Смехуречки #Приколы #Смех #Юмор #Ржака",
-      "rating": 12,
-      "original_url": "https://vk.com/wall-146746714_160452",
-      "images": [
-        "https://sun9-45.vkuserphoto.ru/s/v1/ig2/qTZVGrwNJ2eupS7BuMHjmY3Fw16MGtB7C8S963Ht7TrNZqvDVIsgLsIqLEOxP-hWvV-ofQ7uoQ_ba9aKLYNQnOedFKGPfQ.jpg?quality=96&as=32x30,48x44,72x66,108x100,160x148,240x222,360x332,480x443,540x499,613x566&from=bu&cs=613x0"
-      ],
-      "added_at": "2026-12-13T01:19:53.194458+00:00"
-    },
-    {
-      "id": "vk_smeh_u_rechki_160424",
-      "source_id": "vk_smeh_u_rechki",
-      "type": "mixed",
-      "content": "#Смехуречки #Приколы #Смех #Юмор #Ржака",
-      "rating": 12,
-      "original_url": "https://vk.com/wall-146746714_160424",
-      "images": [
-        "https://sun9-83.vkuserphoto.ru/s/v1/ig2/_N8l_tCvOF7dH5Z2mNea-lGOMxx5KIr0D0aTnowX-rc3dH3tu7HUFdepNhsQFy9szJ3ZjkD-MudcY6E3qPS4zam0u0DzWg.jpg?quality=96&as=32x32,48x48,72x72,108x108,160x161,240x241,360x361,480x482,540x542,640x643,720x723,1080x1084,1214x1219&from=bu&cs=1214x0"
-      ],
-      "added_at": "2026-12-13T01:19:53.194458+00:00"
     }
   ]
 }
