@@ -1,0 +1,83 @@
+{
+  "updated_at": "2026-12-22T11:26:16.832551+00:00",
+  "apps": [
+    {
+      "id": "till_retire",
+      "name": {
+        "en": "Till Retire",
+        "ru": "До пенсии (Till Retire)"
+      },
+      "subtitle": {
+        "en": "Personal retirement countdown, career experience & photo album",
+        "ru": "Обратный отсчёт до пенсии, калькулятор стажа и фотоальбом"
+      },
+      "icon_url": "https://githubusercontent.com",
+      "platforms": [
+        {
+          "store": "play",
+          "label": "Google Play",
+          "url": "https://google.com"
+        },
+        {
+          "store": "rustore",
+          "label": "RuStore",
+          "url": "https://rustore.ru"
+        },
+        {
+          "store": "huawei",
+          "label": "AppGallery",
+          "url": "https://huawei.com"
+        },
+        {
+          "store": "windows",
+          "label": "Windows (.exe / .msi)",
+          "url": "https://github.com"
+        },
+        {
+          "store": "macos",
+          "label": "macOS (.dmg)",
+          "url": "https://github.com"
+        },
+        {
+          "store": "linux",
+          "label": "Linux (.deb)",
+          "url": "https://github.com"
+        }
+      ]
+    },
+    {
+      "id": "pikkek",
+      "name": {
+        "en": "PikKek (Broiler-747)",
+        "ru": "Крутое ПикКек — Бройлер-747"
+      },
+      "subtitle": {
+        "en": "Humor, memes & funny stories aggregator",
+        "ru": "Агрегатор юмора, мемов и весёлых историй"
+      },
+      "icon_url": "https://githubusercontent.com",
+      "platforms": [
+        {
+          "store": "rustore",
+          "label": "RuStore",
+          "url": "https://rustore.ru"
+        },
+        {
+          "store": "windows",
+          "label": "Windows (.exe / .msi)",
+          "url": "https://github.com"
+        },
+        {
+          "store": "macos",
+          "label": "macOS (.dmg)",
+          "url": "https://github.com"
+        },
+        {
+          "store": "linux",
+          "label": "Linux (.deb)",
+          "url": "https://github.com"
+        }
+      ]
+    }
+  ]
+}
