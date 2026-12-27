@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T03:51:51.174393+00:00",
+  "updated_at": "2026-12-27T06:11:37.061024+00:00",
   "apps": [
     {
       "id": "till_retire",
@@ -16,32 +16,27 @@
         {
           "store": "play",
           "label": "Google Play",
-          "url": "https://google.com"
+          "url": "https://play.google.com/store/apps/details?id=com.asmand.retirementday"
         },
         {
           "store": "rustore",
           "label": "RuStore",
-          "url": "https://rustore.ru"
+          "url": "https://www.rustore.ru/catalog/app/com.asmand.retirementday"
         },
         {
           "store": "huawei",
           "label": "AppGallery",
-          "url": "https://huawei.com"
+          "url": "https://appgallery.huawei.com/#/app/C117876593"
         },
         {
           "store": "windows",
           "label": "Windows (.exe / .msi)",
-          "url": "https://github.com"
+          "url": "https://github.com/rustasmand/till-retire/releases/download/v2.0.0/TillRetire-2.0.0-windows-x64.msi"
         },
         {
           "store": "macos",
           "label": "macOS (.dmg)",
-          "url": "https://github.com"
-        },
-        {
-          "store": "linux",
-          "label": "Linux (.deb)",
-          "url": "https://github.com"
+          "url": "https://github.com/rustasmand/till-retire/releases/download/v2.0.0/TillRetire-2.0.0-macos-x64.dmg"
         }
       ]
     },
@@ -58,24 +53,9 @@
       "icon_url": "https://githubusercontent.com",
       "platforms": [
         {
-          "store": "rustore",
-          "label": "RuStore",
-          "url": "https://rustore.ru"
-        },
-        {
-          "store": "windows",
-          "label": "Windows (.exe / .msi)",
-          "url": "https://github.com"
-        },
-        {
-          "store": "macos",
-          "label": "macOS (.dmg)",
-          "url": "https://github.com"
-        },
-        {
-          "store": "linux",
-          "label": "Linux (.deb)",
-          "url": "https://github.com"
+          "store": "play",
+          "label": "Google Play",
+          "url": "https://play.google.com/store/apps/details?id=ru.rustasmand.pikkek"
         }
       ]
     }
