@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T01:55:06.591354+00:00",
+  "updated_at": "2026-12-28T09:09:57.748880+00:00",
   "apps": [
     {
       "id": "till_retire",
@@ -11,7 +11,7 @@
         "en": "Personal retirement countdown, career experience & photo album",
         "ru": "Обратный отсчёт до пенсии, калькулятор стажа и фотоальбом"
       },
-      "icon_url": "https://raw.githubusercontent.com/rustasmand/till-retire/refs/heads/main/icon/ic_launcher-playstore.png",
+      "icon_url": "https://raw.githubusercontent.com/rustasmand/till-retire/main/icon/ic_launcher-playstore.png",
       "platforms": [
         {
           "store": "play",
@@ -50,12 +50,22 @@
         "en": "Humor, memes & funny stories aggregator",
         "ru": "Агрегатор юмора, мемов и весёлых историй"
       },
-      "icon_url": "https://githubusercontent.com",
+      "icon_url": "https://raw.githubusercontent.com/rustasmand/pikkek-app/main/icon/ic_launcher-playstore.png",
       "platforms": [
         {
           "store": "play",
           "label": "Google Play",
           "url": "https://play.google.com/store/apps/details?id=ru.rustasmand.pikkek"
+        },
+        {
+          "store": "windows",
+          "label": "Windows (.exe / .msi)",
+          "url": "https://github.com/rustasmand/pikkek-app/releases/download/v1.0.0/PikKek-1.0.0-windows-x64.msi"
+        },
+        {
+          "store": "macos",
+          "label": "macOS (.dmg)",
+          "url": "https://github.com/rustasmand/pikkek-app/releases/download/v1.0.0/PikKek-1.0.0-macos-x64.dmg"
         }
       ]
     }
